@@ -16,21 +16,25 @@ no fallback positions. Once the terms are agreed, they go into `terms-sheet.md` 
 
 ## Operating budget (Exhibit D)
 
-`operating-budget.pdf` (`python3 tools/build_burton_budget.py`), two pages for the owner:
+`operating-budget.pdf` (`python3 tools/build_burton_budget.py`), three pages for the owner:
 
-- **Page 1:** the stabilized target year, laid out like the Courthouse Square Exhibit D Tier One
+- **Page 1:** a summary in three sections: (A) building expenses (Tier One), (B) business
+  operating income and expenses, (C) the Building Owner's Tier Two rent and its return on building
+  values of $800,000, $1,200,000 and $1,800,000. Columns: startup year, floor, target, optimistic.
+- **Page 2:** the stabilized target year, laid out like the Courthouse Square Exhibit D Tier One
   budget sheet (summary box, boxed ledger, Shared / Inn Rooms / Food & Bev columns). Upkeep and
   utilities are split into line items, with a 10% contingency in place of a management fee or
   repair reserve.
-- **Page 2:** the same lines for Year 1 (kitchen and bar open for the second half only), a
-  rooms-only year, the conservative floor, and the target, with Tier Two rent and what is left.
+- **Page 3:** the same lines for the startup year (kitchen and bar open for the second half
+  only), a rooms-only year, the floor, the target and the optimistic case, with Tier Two rent and
+  what is left.
 
 Upkeep and utility lines are low estimates (no bills or quotes yet; the tenant does most upkeep
 labor); electricity is a $15,000 placeholder that allows for the solar on the building. Kitchen and
 bar labor is the greater of 32% of sales or the cost of staffing the schedule, so the weak cases do
 not understate labor. All inputs sit at the top of the build script, in a `model()` shared with the prospectus
 numbers. The same inputs and formulas are in the Google Sheet "Burton Inn - Exhibit D - Projected
-Operating Budget" (tabs: Exhibit D, Cases, Assumptions); the PDF is built from the script, not the
+Operating Budget" (tabs: Summary, Exhibit D, Cases, Assumptions); the PDF is built from the script, not the
 sheet, so change both together.
 
 ## Prospectus

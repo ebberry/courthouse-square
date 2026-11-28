@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 # Build the Burton Inn Exhibit D (burton-inn/operating-budget.pdf).
-#   Page 1: projected annual operating budget for the stabilized target year,
+#   Page 1: summary in three sections (building, business, Building Owner).
+#   Page 2: projected annual operating budget for the stabilized target year,
 #           laid out like the Courthouse Square "Exhibit D - Estimated Budget
 #           Allocations - Tier One" sheet (summary box, boxed ledger, three
 #           allocation columns).
-#   Page 2: the same lines for Year 1 (kitchen opens mid-year), rooms only,
+#   Page 3: the same lines for the startup year (kitchen opens mid-year), rooms only,
 #           the conservative floor, and the target, with rent and what is left.
 #
 # Revenue assumptions are the prospectus cases. Cost rates come from the Google
@@ -42,7 +43,15 @@ CASES = {
                    breakfast=20 * 9 * 4 * 42,
                    commissary=32 * 2 * 50,
                    misc=6820),
+    'optimistic': dict(occ=0.62, adr=225,
+                   bar=22 * 38 * 4 * 42,
+                   dinners_n=30,
+                   dinners=150 * 35 * 30 * 0.90,
+                   breakfast=50 * 10 * 4 * 42,
+                   commissary=50 * 8 * 50,
+                   misc=9000),
 }
+VALUES = [800000, 1200000, 1800000]                 # building values for the Building Owner's return
 ROOMS, DAYS, ALOS = 4, 365, 2.5
 OTA_SHARE, OTA_RATE = 0.75, 0.15
 PROPERTY = [                                        # Tier One: paid by tenant at actual cost
@@ -205,14 +214,14 @@ def ledger(m):
     return t
 
 # ---------------- page 2: Year 1, floor, target ----------------
-def cases_table(ms):
-    """ms = [year 1, rooms only, floor, target] models. One column each."""
+def cases_table(ms, heads):
+    """ms = one model per column; heads = column headings."""
     d, st = [], []
     n = len(ms)
-    WC = [190] + [12, 64.5] * n
+    WC = [508 - 66 * n] + [10, 56] * n
     def row(label, vals, bold=False, fmt=money, grid=True, align=TA_LEFT):
         f = FB if bold else FN
-        r = [P(label, f, 8.5, align)]
+        r = [P(label, f, 7.5, align)]
         for v in vals:
             r += [P('$' if fmt is money else '', f, 8), P(fmt(v), f, 8, TA_RIGHT)]
         d.append(r); i = len(d) - 1
@@ -224,9 +233,8 @@ def cases_table(ms):
         st.extend([('SPAN', (0, i), (-1, i)), ('LINEBELOW', (0, i), (-1, i), 0.9, colors.black),
                    ('LINEABOVE', (0, i), (-1, i), 0.9, colors.black)])
     hdr = lambda t: P(t, size=7.5, align=TA_CENTER, color=GRAY)
-    d.append([P('ANNUAL BUDGET BY CASE', size=7.5, align=TA_RIGHT, color=GRAY),
-              hdr('YEAR 1<br/>(kitchen mid-year)'), '', hdr('ROOMS ONLY<br/>(no kitchen)'), '',
-              hdr('FLOOR<br/>(stabilized)'), '', hdr('TARGET<br/>(stabilized)'), ''])
+    d.append([P('ANNUAL BUDGET BY CASE', size=7.5, align=TA_RIGHT, color=GRAY)] +
+             [x for h in heads for x in (hdr(h), '')])
     st += [('SPAN', (2 * k + 1, 0), (2 * k + 2, 0)) for k in range(n)]
     head('Projected Revenue')
     row('Inn rooms', [m['rev_rooms'] for m in ms])
@@ -240,7 +248,7 @@ def cases_table(ms):
     head('Budget, Rent and Result')
     row('10% Contingency Reserve', [sum(m['contingency']) for m in ms])
     row('TOTAL ANNUAL OPERATING BUDGET', [m['budget'] for m in ms], True, align=TA_RIGHT)
-    row('Tier Two rent to owner ****', [m['tier_two'] for m in ms])
+    row('Tier Two rent to Building Owner ****', [m['tier_two'] for m in ms])
     row('TOTAL COST INCLUDING RENT', [m['budget'] + m['tier_two'] for m in ms], True, align=TA_RIGHT)
     row('NET AFTER ALL COSTS', [m['net'] for m in ms], True, align=TA_RIGHT)
     row('Rent and property costs as a share of revenue', [(m['tier_two'] + m['tier_one']) / m['rev'] for m in ms], fmt=pct)
@@ -249,17 +257,95 @@ def cases_table(ms):
                                 ('LINEBELOW', (0, 0), (-1, 0), 0.9, colors.black)] + PAD))
     return t
 
+# ---------------- page 1: summary in three sections ----------------
+def abc_table(ms, heads):
+    """A building expenses, B business income and expenses, C Building Owner."""
+    d, st = [], []
+    n = len(ms)
+    WC = [508 - 70 * n] + [10, 60] * n
+    def row(label, vals, bold=False, fmt=money, indent=True, shade=False):
+        f = FB if bold else FN
+        r = [P(('&nbsp;&nbsp;&nbsp;' if indent and not bold else '') + label, f, 8, TA_LEFT)]
+        for v in vals:
+            r += [P('$' if fmt is money else '', f, 8), P(fmt(v), f, 8, TA_RIGHT)]
+        d.append(r); i = len(d) - 1
+        st.append(('LINEBELOW', (0, i), (-1, i), 0.3, colors.Color(0.7, 0.7, 0.7)))
+        if bold:
+            st.append(('LINEABOVE', (1, i), (-1, i), 0.9, colors.black))
+        if shade:
+            st.append(('BACKGROUND', (0, i), (-1, i), colors.Color(0.93, 0.93, 0.93)))
+    def head(title, sub=False):
+        d.append([P(title, FB, 7.8 if sub else 8.5, TA_LEFT)] + [''] * (2 * n)); i = len(d) - 1
+        st.append(('SPAN', (0, i), (-1, i)))
+        if not sub:
+            st.extend([('BACKGROUND', (0, i), (-1, i), colors.Color(0.85, 0.85, 0.85)),
+                       ('LINEABOVE', (0, i), (-1, i), 0.9, colors.black), ('LINEBELOW', (0, i), (-1, i), 0.9, colors.black)])
+    def gap():
+        d.append([''] * (2 * n + 1))
+    hdr = lambda t: P(t, size=7.5, align=TA_CENTER, color=GRAY)
+    d.append([''] + [x for h in heads for x in (hdr(h), '')])
+    st.extend(('SPAN', (2 * k + 1, 0), (2 * k + 2, 0)) for k in range(n))
+    col = lambda f: [f(m) for m in ms]
+    ops = lambda m, k: m['sections'][2][1][k]
+    line = lambda r: sum(r[1:])
+    head('A. BUILDING EXPENSES (TIER ONE) - paid by the business at actual cost')
+    for j, (label, _) in enumerate(PROPERTY):
+        row(label.replace(' **', '').replace(' (actual)', ''), col(lambda m: line(m['sections'][0][1][j])))
+    row('Total building expenses', col(lambda m: m['tier_one']), True)
+    gap()
+    head('B. BUSINESS OPERATING INCOME AND EXPENSES')
+    head('Revenue', True)
+    row('Inn rooms (4 guest rooms)', col(lambda m: m['rev_rooms']))
+    row('Food and bar (4 nights a week)', col(lambda m: m['bar']))
+    row("Chef's dinners", col(lambda m: m['dinners']))
+    row('Morning coffee', col(lambda m: m['breakfast']))
+    row('Commissary rental', col(lambda m: m['commissary']))
+    row('Misc kitchen and events', col(lambda m: m['misc']))
+    row('Gross revenue', col(lambda m: m['rev']), True)
+    head('Expenses', True)
+    row('Building expenses (Section A)', col(lambda m: m['tier_one']))
+    row('Utilities', col(lambda m: sum(m['sec_tot'][1])))
+    row('Guest room costs and booking commissions', col(lambda m: sum(line(ops(m, k)) for k in range(4))))
+    row('Food and drink: cost of goods and supplies', col(lambda m: line(ops(m, 4)) + line(ops(m, 7))))
+    row('Kitchen, bar and counter labor', col(lambda m: line(ops(m, 5))))
+    row('Credit card fees', col(lambda m: line(ops(m, 6))))
+    row('Insurance, software and kitchen services', col(lambda m: sum(line(ops(m, k)) for k in range(8, 12))))
+    row('Contingency reserve (10% of all lines)', col(lambda m: sum(m['contingency'])))
+    row('Total expenses before rent', col(lambda m: m['budget']), True)
+    row('Tier Two rent to the Building Owner', col(lambda m: m['tier_two']))
+    row('Net to the business', col(lambda m: m['net']), True, shade=True)
+    gap()
+    head('C. BUILDING OWNER')
+    row('Tier Two rent', col(lambda m: m['tier_two']), True, indent=False)
+    head('Return on investment at a building value of:', True)
+    for v in VALUES:
+        row(f'${v:,.0f}', col(lambda m: m['tier_two'] / v), fmt=pct)
+    t = Table(d, colWidths=WC, rowHeights=[24] + [12.6] * (len(d) - 1))
+    t.setStyle(TableStyle(st + [('BOX', (0, 0), (-1, -1), 1.2, colors.black),
+                                ('LINEBELOW', (0, 0), (-1, 0), 0.9, colors.black)] + PAD))
+    return t
+
 def footer(canvas, doc):
     canvas.setFont(FN, 8.5)
-    canvas.drawString(40, 30, f'Burton Inn Exhibit D - Projected Operating Budget - page {doc.page} of 2')
+    canvas.drawString(40, 30, f'Burton Inn Exhibit D - Projected Operating Budget - page {doc.page} of 3')
 
 if __name__ == '__main__':
     T, F, Y1, RO = model('target'), model('floor'), model('target', year1=True), model('target', rooms_only=True)
+    O = model('optimistic')
     doc = SimpleDocTemplate(OUT, pagesize=letter, leftMargin=52, rightMargin=52, topMargin=46, bottomMargin=46,
                             title='The Burton Inn - Exhibit D - Projected Annual Operating Budget')
     note = lambda s: P(s, FB, 7.6, TA_LEFT)
     title = lambda s, sz: P(s, FB, sz, TA_CENTER, GRAY)
     story = [
+        title('THE BURTON INN', 12.5), Spacer(1, 4),
+        title('EXHIBIT D - SUMMARY: BUILDING, BUSINESS AND BUILDING OWNER', 11.5), Spacer(1, 3),
+        P(STAMP, FB, 7, TA_RIGHT), Spacer(1, 1),
+        abc_table([Y1, F, T, O], ['STARTUP YEAR<br/>(kitchen mid-year)', 'FLOOR<br/>(stabilized)',
+                                  'TARGET<br/>(stabilized)', 'OPTIMISTIC<br/>(stabilized)']), Spacer(1, 8),
+        note('Startup year: rooms open all year at 75% of a stabilized year; the kitchen and bar open halfway through the year.'),
+        note('Tier Two: 10% of gross revenue. No minimum in Lease Year 1; from 2028, not less than $19,800 a year.'),
+        note('Return on investment: Tier Two rent divided by the building value. Line detail is on pages 2 and 3.'),
+        PageBreak(),
         title('THE BURTON INN', 12.5), Spacer(1, 4),
         title('EXHIBIT D - PROJECTED ANNUAL OPERATING BUDGET - STABILIZED YEAR', 11.5), Spacer(1, 3),
         P(STAMP, FB, 7, TA_RIGHT), Spacer(1, 1),
@@ -268,20 +354,22 @@ if __name__ == '__main__':
         note('** Tier One: paid by tenant at actual cost'),
         note('Utility and upkeep figures are estimates until bills and quotes are in. Electricity allows for the solar on the building.'),
         note('Most upkeep labor is done by the tenant.'),
-        note(f"Stabilized year at the target case: {T['occ']:.0%} occupancy at ${T['adr']} a night. Year 1 and the floor case are on page 2."),
+        note(f"Stabilized year at the target case: {T['occ']:.0%} occupancy at ${T['adr']} a night. The other cases are on page 3."),
         PageBreak(),
         title('THE BURTON INN', 12.5), Spacer(1, 4),
-        title('EXHIBIT D - YEAR 1, ROOMS ONLY, FLOOR AND TARGET', 11.5), Spacer(1, 12),
-        cases_table([Y1, RO, F, T]), Spacer(1, 8),
-        note('Year 1: target case with a staged opening. Rooms reach 75% of a stabilized year; the kitchen and bar open halfway through the year.'),
+        title('EXHIBIT D - LINE DETAIL BY CASE', 11.5), Spacer(1, 12),
+        cases_table([Y1, RO, F, T, O], ['STARTUP<br/>YEAR', 'ROOMS ONLY<br/>(no kitchen)',
+                                        'FLOOR<br/>(stabilized)', 'TARGET<br/>(stabilized)', 'OPTIMISTIC<br/>(stabilized)']), Spacer(1, 8),
+        note('Startup year: target case with a staged opening. Rooms reach 75% of a stabilized year; the kitchen and bar open halfway through the year.'),
         note('Rooms only: target-case rooms for a full year with the kitchen and bar not open.'),
-        note(f"Floor: {F['occ']:.0%} occupancy at ${F['adr']} a night, with a slower bar, fewer dinners and half the breakfast trade."),
+        note(f"Floor: {F['occ']:.0%} occupancy at ${F['adr']} a night, with a slower bar, fewer dinners and half the morning coffee trade."),
+        note(f"Optimistic: {O['occ']:.0%} occupancy at ${O['adr']} a night, 22 bar covers a night, 30 chef's dinners at 90% sold, 50 coffee sales a morning."),
         note('Kitchen and bar labor is the greater of 32% of sales or the staffing needed to keep the schedule open.'),
         note('Fixed costs are shown for a full year in every case.'),
         note('**** 10% of gross revenue. No minimum in Lease Year 1; from 2028, not less than $19,800 a year. Assumes the $70,000 advance is repaid by March 31, 2027.'),
     ]
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
     print('wrote', OUT)
-    for name, m in (('year1', Y1), ('rooms only', RO), ('floor', F), ('target', T)):
+    for name, m in (('year1', Y1), ('rooms only', RO), ('floor', F), ('target', T), ('optimistic', O)):
         print(f"{name}: rev {m['rev']:,.0f} budget {m['budget']:,.2f} rent {m['tier_two']:,.2f} net {m['net']:,.2f} "
               f"cov {(m['rev'] - m['opex']) / (m['tier_two'] + m['tier_one']):.2f}")
