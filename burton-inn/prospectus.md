@@ -1,7 +1,7 @@
 # The Burton Inn
 
 **A Five-Year Lease and a Path to Purchase — prepared for the building owner**
-**Draft v4.3 — November 22, 2026 — replaces the July 2026 version**
+**Draft v4.4 — November 28, 2026 — replaces the July 2026 version**
 
 > *A summary of the proposed lease: how the rent works, what the owner receives, and how the purchase price would be set. The projected cost of running the inn is itemized in the attached Exhibit D. Figures are projections from the stated assumptions, not guarantees.*
 
@@ -37,7 +37,7 @@
 
 The minimum is paid monthly. The percentage is paid within a month after each calendar quarter, with a true-up by March 31. The tenant sends a monthly revenue report and a certified annual statement, and the owner may audit once a year.
 
-| At stabilized revenue | Conservative (floor) | Target |
+| At stabilized revenue | Conservative | Target |
 |---|--:|--:|
 | Gross revenue | {F_rev} | {T_rev} |
 | Tier Two to the owner (10%) | {F_t2} | {T_t2} |
@@ -46,7 +46,7 @@ The minimum is paid monthly. The percentage is paid within a month after each ca
 | Tenant's other operating costs (Exhibit D) | {F_opex} | {T_opex} |
 | Left for the tenant after all costs | {F_net} | {T_net} |
 
-Rent and property costs of {share_lo}–{share_hi}% of revenue are above the 6–10% usual for restaurants. At the floor the tenant runs at a loss, because the staff needed to keep the bar and kitchen open does not shrink with sales. If revenue falls, Tier Two falls with it, down to the minimum.
+Rent and property costs of {share_lo}–{share_hi}% of revenue are above the 6–10% usual for restaurants. In the conservative case the tenant runs at a small loss, because the staff needed to keep the bar and kitchen open does not shrink with sales. If revenue falls, Tier Two falls with it, down to the minimum.
 
 ## 2 · Who Does What
 
@@ -77,8 +77,8 @@ Lease Year 1 runs from signing through December 31, 2027. Revenue is assumed to 
 | **Five-year total** | | **{sumF}** | | **{sumT}** |
 
 - **Property costs the owner no longer pays:** about $19,500 a year for the empty building today, or $97,500 over five years.
-- **Year 1:** with the kitchen open for half the year, the tenant runs at a small loss. Rent that year is 10% of revenue with no minimum.
-- **If the kitchen is delayed further:** Exhibit D shows a rooms-only year. The rooms alone carry the property costs and the minimum rent, at a small loss to the tenant.
+- **Year 1:** with the kitchen open for half the year, the tenant about breaks even. Rent that year is 10% of revenue with no minimum.
+- **If the kitchen is delayed further:** Exhibit D shows a rooms-only year. The rooms alone carry the property costs and the rent.
 
 | End of Year 5 | If the purchase closes | If it does not |
 |---|---|---|
@@ -134,14 +134,14 @@ A Cornell study of 3,699 hotels found that occupancy takes about 3.1 years on av
 
 ## 8 · Revenue Assumptions
 
-| Line of business | Floor | Target | Basis (floor / target) |
+| Line of business | Conservative | Target | Basis (conservative / target) |
 |---|--:|--:|---|
-| Inn — 4 guest rooms | {F_rooms} | {T_rooms} | 36% / 50% occupancy at $210 / $215 a night. The Vashon short-term-rental average is 52% (AirDNA, June 2026). |
-| Cocktail bar (Sylvan Kitchen) | {F_bar} | {T_bar} | 12.5 / 18 covers a night at $38, 4 nights a week, 42 weeks. |
-| Chef's dinners | {F_dinners} | {T_dinners} | 16 / 24 dinners a year, 35 seats at $150, 55% / 85% sold. |
-| Breakfast and coffee | {F_breakfast} | {T_breakfast} | 20 / 40 sales a morning at $9 / $10, 4 mornings a week, 42 weeks. |
+| Inn — 4 guest rooms | {F_rooms} | {T_rooms} | 50% / 65% occupancy at $210 / $215 a night. The Vashon short-term-rental average is 52% (AirDNA, June 2026). |
+| Food and bar (Sylvan Kitchen) | {F_bar} | {T_bar} | 12.5 / 18 covers a night at $38, 4 nights a week, 42 weeks. |
+| Chef's dinners and pop-ups | {F_dinners} | {T_dinners} | 12 / 18 events a year, 35 seats at $150, 60% / 75% sold. |
+| Morning coffee | {F_breakfast} | {T_breakfast} | 20 / 40 sales a morning at $9 / $10, 4 mornings a week, 42 weeks. |
 | Commissary rental | {F_commissary} | {T_commissary} | $32 / $50 an hour, 2 / 5 hours a week. |
 | Misc kitchen and events | {F_misc} | {T_misc} | Small hires and private events. |
 | **Total** | **{F_rev}** | **{T_rev}** | Costs are in Exhibit D. A source list is available on request. |
 
-[[notes:7]]
+[[notes:6]]
