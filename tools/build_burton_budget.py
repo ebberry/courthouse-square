@@ -29,24 +29,24 @@ STAMP = 'eb20261113'
 
 # ---------------- INPUTS ----------------
 CASES = {
-    'target': dict(occ=0.50, adr=215,
+    'target': dict(occ=0.65, adr=215,
                    bar=18 * 38 * 4 * 42,            # covers x check x nights/wk x weeks
-                   dinners_n=24,
-                   dinners=150 * 35 * 24 * 0.85,    # ticket x seats x dinners a year x share sold
+                   dinners_n=18,
+                   dinners=150 * 35 * 18 * 0.75,    # ticket x seats x dinners a year x share sold
                    breakfast=40 * 10 * 4 * 42,      # sales x average sale x mornings/wk x weeks
                    commissary=50 * 5 * 50,          # rate x hours/wk x weeks
                    misc=7000),
-    'floor':  dict(occ=0.36, adr=210,
+    'floor':  dict(occ=0.50, adr=210,
                    bar=12.5 * 38 * 4 * 42,
-                   dinners_n=16,
-                   dinners=150 * 35 * 16 * 0.55,
+                   dinners_n=12,
+                   dinners=150 * 35 * 12 * 0.60,
                    breakfast=20 * 9 * 4 * 42,
                    commissary=32 * 2 * 50,
                    misc=6820),
-    'optimistic': dict(occ=0.62, adr=225,
+    'optimistic': dict(occ=0.85, adr=225,
                    bar=22 * 38 * 4 * 42,
-                   dinners_n=30,
-                   dinners=150 * 35 * 30 * 0.90,
+                   dinners_n=24,
+                   dinners=150 * 35 * 24 * 0.85,
                    breakfast=50 * 10 * 4 * 42,
                    commissary=50 * 8 * 50,
                    misc=9000),
@@ -145,6 +145,14 @@ def money(x, dash=True):
     if dash and abs(x) < 0.005:
         return '-'
     return f'({-x:,.2f})' if x < 0 else f'{x:,.2f}'
+def money0(x):
+    if abs(x) < 0.5:
+        return '-'
+    return f'({-x:,.0f})' if x < 0 else f'{x:,.0f}'
+def five_year(case):
+    """Tier Two over Lease Years 1-5: startup year, then the RAMP."""
+    rev = model(case)['rev']
+    return model(case, year1=True)['tier_two'] + sum(max(TIER_TWO_MIN, rev * r * TIER_TWO) for r in RAMP[1:])
 def pct(x):
     return f'{x * 100:.1f}%'
 PAD = [('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
@@ -258,16 +266,16 @@ def cases_table(ms, heads):
     return t
 
 # ---------------- page 1: summary in three sections ----------------
-def abc_table(ms, heads):
+def abc_table(ms, heads, fives):
     """A building expenses, B business income and expenses, C Building Owner."""
     d, st = [], []
     n = len(ms)
     WC = [508 - 70 * n] + [10, 60] * n
-    def row(label, vals, bold=False, fmt=money, indent=True, shade=False):
+    def row(label, vals, bold=False, fmt=money0, indent=True, shade=False):
         f = FB if bold else FN
         r = [P(('&nbsp;&nbsp;&nbsp;' if indent and not bold else '') + label, f, 8, TA_LEFT)]
         for v in vals:
-            r += [P('$' if fmt is money else '', f, 8), P(fmt(v), f, 8, TA_RIGHT)]
+            r += [P('$' if fmt is not pct else '', f, 8), P(fmt(v), f, 8, TA_RIGHT)]
         d.append(r); i = len(d) - 1
         st.append(('LINEBELOW', (0, i), (-1, i), 0.3, colors.Color(0.7, 0.7, 0.7)))
         if bold:
@@ -297,7 +305,7 @@ def abc_table(ms, heads):
     head('Revenue', True)
     row('Inn rooms (4 guest rooms)', col(lambda m: m['rev_rooms']))
     row('Food and bar (4 nights a week)', col(lambda m: m['bar']))
-    row("Chef's dinners", col(lambda m: m['dinners']))
+    row("Chef's dinners and pop-ups", col(lambda m: m['dinners']))
     row('Morning coffee', col(lambda m: m['breakfast']))
     row('Commissary rental', col(lambda m: m['commissary']))
     row('Misc kitchen and events', col(lambda m: m['misc']))
@@ -317,6 +325,8 @@ def abc_table(ms, heads):
     gap()
     head('C. BUILDING OWNER')
     row('Tier Two rent', col(lambda m: m['tier_two']), True, indent=False)
+    row('Tier Two rent per month', col(lambda m: m['tier_two'] / 12))
+    row('Five-year total, Lease Years 1-5', fives)
     head('Return on investment at a building value of:', True)
     for v in VALUES:
         row(f'${v:,.0f}', col(lambda m: m['tier_two'] / v), fmt=pct)
@@ -340,10 +350,13 @@ if __name__ == '__main__':
         title('THE BURTON INN', 12.5), Spacer(1, 4),
         title('EXHIBIT D - SUMMARY: BUILDING, BUSINESS AND BUILDING OWNER', 11.5), Spacer(1, 3),
         P(STAMP, FB, 7, TA_RIGHT), Spacer(1, 1),
-        abc_table([Y1, F, T, O], ['STARTUP YEAR<br/>(kitchen mid-year)', 'FLOOR<br/>(stabilized)',
-                                  'TARGET<br/>(stabilized)', 'OPTIMISTIC<br/>(stabilized)']), Spacer(1, 8),
+        abc_table([Y1, F, T, O], ['STARTUP YEAR<br/>(kitchen mid-year)', 'CONSERVATIVE<br/>(slow year)',
+                                  'TARGET<br/>(expected year)', 'OPTIMISTIC<br/>(strong year)'],
+                  [0, five_year('floor'), five_year('target'), five_year('optimistic')]), Spacer(1, 8),
+        note('Tier One = building costs the business pays. Tier Two = rent to the Building Owner.'),
         note('Startup year: rooms open all year at 75% of a stabilized year; the kitchen and bar open halfway through the year.'),
         note('Tier Two: 10% of gross revenue. No minimum in Lease Year 1; from 2028, not less than $19,800 a year.'),
+        note('Five-year total: the startup year, then 90%, 100%, 103% and 106% of the stabilized year shown.'),
         note('Return on investment: Tier Two rent divided by the building value. Line detail is on pages 2 and 3.'),
         PageBreak(),
         title('THE BURTON INN', 12.5), Spacer(1, 4),
@@ -359,11 +372,11 @@ if __name__ == '__main__':
         title('THE BURTON INN', 12.5), Spacer(1, 4),
         title('EXHIBIT D - LINE DETAIL BY CASE', 11.5), Spacer(1, 12),
         cases_table([Y1, RO, F, T, O], ['STARTUP<br/>YEAR', 'ROOMS ONLY<br/>(no kitchen)',
-                                        'FLOOR<br/>(stabilized)', 'TARGET<br/>(stabilized)', 'OPTIMISTIC<br/>(stabilized)']), Spacer(1, 8),
+                                        'CONSERVATIVE<br/>(stabilized)', 'TARGET<br/>(stabilized)', 'OPTIMISTIC<br/>(stabilized)']), Spacer(1, 8),
         note('Startup year: target case with a staged opening. Rooms reach 75% of a stabilized year; the kitchen and bar open halfway through the year.'),
         note('Rooms only: target-case rooms for a full year with the kitchen and bar not open.'),
-        note(f"Floor: {F['occ']:.0%} occupancy at ${F['adr']} a night, with a slower bar, fewer dinners and half the morning coffee trade."),
-        note(f"Optimistic: {O['occ']:.0%} occupancy at ${O['adr']} a night, 22 bar covers a night, 30 chef's dinners at 90% sold, 50 coffee sales a morning."),
+        note(f"Conservative: {F['occ']:.0%} occupancy at ${F['adr']} a night, with a slower bar, fewer dinners and half the morning coffee trade."),
+        note(f"Optimistic: {O['occ']:.0%} occupancy at ${O['adr']} a night, 22 bar covers a night, 24 chef's dinners and pop-ups at 85% sold, 50 coffee sales a morning."),
         note('Kitchen and bar labor is the greater of 32% of sales or the staffing needed to keep the schedule open.'),
         note('Fixed costs are shown for a full year in every case.'),
         note('**** 10% of gross revenue. No minimum in Lease Year 1; from 2028, not less than $19,800 a year. Assumes the $70,000 advance is repaid by March 31, 2027.'),
