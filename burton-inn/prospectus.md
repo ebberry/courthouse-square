@@ -1,7 +1,7 @@
 # The Burton Inn
 
 **A Five-Year Lease and a Path to Purchase — prepared for the building owner**
-**Draft v4.4 — November 28, 2026 — replaces the July 2026 version**
+**Draft v4.5 — December 21, 2026 — replaces the July 2026 version**
 
 > *A summary of the proposed lease: how the rent works, what the owner receives, and how the purchase price would be set. The projected cost of running the inn is itemized in the attached Exhibit D. Figures are projections from the stated assumptions, not guarantees.*
 
@@ -121,7 +121,7 @@ If included, the Yellow House is appraised the same way (today's value, adjusted
 
 ## 6 · If the Inn Is Still Growing
 
-A Cornell study of 3,699 hotels found that occupancy takes about 3.1 years on average to stabilize. With the rooms opening in 2027 and the kitchen mid-year, the value review will see about two and a half years of rooms and less of the kitchen. Proposed: if the purchase has not closed by the end of Year 5 and the tenant is in good standing, the tenant may extend once, for up to two years, on the same terms and at the price already set.
+A Cornell study of 3,699 hotels found that occupancy takes about 3.1 years on average to stabilize. With the rooms opening in 2027 and the kitchen mid-year, the value review will see about two and a half years of rooms and less of the kitchen. Proposed: the tenant may renew the lease once, for five more years, with the Tier Two rent renegotiated. The renewal is separate from the purchase: the purchase keeps its own dates, and the tenant may defer its decision once, to March 31, 2031.
 
 ## 7 · Zoning and Permits
 

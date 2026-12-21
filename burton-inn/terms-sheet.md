@@ -1,14 +1,14 @@
 # The Burton Inn Lease
 
 **Two-Tier Value-Sharing Lease© — 24007 Vashon Highway SW, Vashon (Burton), Washington 98070**
-**Draft v0.15 — December 21, 2026 — five-year term; ten percent of gross revenue with a minimum; purchase planning after Lease Year 3; books, operating standards, and arbitration**
+**Draft v0.16 — December 21, 2026 — five-year term with a five-year renewal; ten percent of gross revenue with a minimum; purchase planning after Lease Year 3; books, operating standards, and arbitration**
 
 > *Section 1/3, including its Exhibits, incorporates Sections 2/3 and 3/3 (Version 2.1, September 19, 2026), which are attached and apply unchanged. Section 1/3 governs Sections 2/3 and 3/3 if any conflict arises. Capitalized terms have the meanings assigned in Section 3/3 unless specifically defined here.*
 
 **THE DEAL IN BRIEF** *(a summary only; the Articles and Exhibits below control)*
 
 - **What is leased:** the whole Burton Inn building and grounds, to a single tenant.
-- **How long:** five years, through December 31, 2031. Years 1–3 establish the business; Years 4–5 are for completing the purchase.
+- **How long:** five years, through December 31, 2031, with Tenant's option to renew for five more years (through 2036). Tier Two rent is renegotiated for the renewal. Years 1–3 establish the business; Years 4–5 are for planning and completing the purchase.
 - **Tier One (property costs):** Tenant pays the property's taxes, insurance, and routine upkeep at actual cost (about $21,300 a year), and all utilities directly. Landlord's costs of owning the building are covered.
 - **Tier Two (Landlord's return):** Landlord receives ten percent (10%) of the inn's gross revenue, with a guaranteed minimum of $1,650 a month starting January 1, 2028. Landlord's return rises and falls with the business.
 - **Path to purchase:** After Lease Year 3 the parties meet, set the price by the agreed method, and Tenant says whether the business will support a purchase. Tenant may buy the inn, or the inn and the Yellow House together (Exhibit I).
@@ -56,9 +56,14 @@
 
 **3.04 Initial Term.** From the Lease Start Date through the Lease Expiration Date.
 
-**3.05 Lease Expiration Date.** December 31, 2031 (the end of Lease Year 5), unless extended under Article 3.06 or sooner terminated under the Lease.
+**3.05 Lease Expiration Date.** December 31, 2031 (the end of Lease Year 5), unless renewed under Article 3.06.
 
-**3.06 Extension Option.** [To be agreed. Proposed: if the purchase under Exhibit I has not closed by the Lease Expiration Date and no Event of Default exists, Tenant may extend the Term once, for up to two (2) years, by written notice to Landlord at least nine (9) months before the Lease Expiration Date. All terms stay the same during the extension, including the $1,650 monthly minimum, the ten percent (10%) rate, and the Purchase Price set under Exhibit I.]
+**3.06 Renewal Option.** Tenant may renew this Lease once, for five (5) years (January 1, 2032 through December 31, 2036, the "Renewal Term"), as follows:
+
+- **(a) Notice.** Tenant gives Landlord written notice by December 31, 2030. Tenant may renew only if no Event of Default exists when it gives notice or when the Renewal Term begins.
+- **(b) Same terms, except rent.** The Renewal Term is on the terms of this Lease, except that Base Rent Tier Two for the Renewal Term is renegotiated under paragraph (c). Base Rent Tier One does not change.
+- **(c) Rent renegotiation.** After Tenant's notice, the parties will negotiate in good faith the Tier Two percentage and minimum for the Renewal Term, in light of the business's record and rents for comparable properties. [If they have not agreed by June 30, 2031, the percentage stays at ten percent (10%) and the Minimum Tier Two Rent is adjusted for inflation from January 1, 2028 to January 1, 2032.]
+- **(d) Separate from the purchase.** The Renewal Term does not extend the Option to Purchase, which runs on its own dates under Exhibit I. During the Renewal Term Tenant has the right to match in Exhibit I, Section I.8.
 
 **3.07 Lease Years.** Lease Year 1 runs from the Lease Start Date through December 31, 2027. Each later Lease Year is a calendar year (January 1 through December 31). Lease Years are fixed and do not move if opening is delayed.
 
@@ -74,7 +79,7 @@
 - From Lease Year 2 (January 1, 2028 onward): Minimum Tier Two Rent of $1,650.00 per month ($19,800 per year), plus any amount by which ten percent (10%) of Gross Revenue for the Lease Year exceeds the minimum.
 - Examples for a full Lease Year: Gross Revenue of $150,000 means Tier Two of $19,800 (the minimum); $270,000 means $27,000; $450,000 means $45,000.
 
-*Escalation: None. The minimum and the ten percent (10%) rate are fixed for the Term, including any extension; Landlord's return grows as the business grows.*
+*Escalation: None during the Initial Term. The minimum and the ten percent (10%) rate are fixed through December 31, 2031; Landlord's return grows as the business grows. Tier Two for the Renewal Term is renegotiated under Article 3.06.*
 
 **4.04 Rent Payment.** The Minimum Tier Two Rent is paid monthly under Section 2/3 Article 1.01. The percentage portion of Tier Two is paid quarterly, by the last day of the month after each calendar quarter (April 30, July 31, October 31, and January 31), with a year-end true-up, as set out in Exhibit H, Section 3. Tier One items are paid as billed under Exhibit H, Section 2. Partial months are prorated by days.
 
@@ -344,11 +349,17 @@ This Addendum is part of Section 1/3 and controls over Sections 2/3 and 3/3 wher
 
 **I.4 Yellow House.** If Landlord owns the neighboring Yellow House parcel when Tenant exercises the Option, Tenant may elect to buy it together with the property. Its price is its appraised value on the Lease Start Date, set by the same appraiser and adjusted for inflation as in Section I.3(a). No Rent-Based Value applies to it.
 
-**I.5 Purchase Plan.** The Option is Tenant's right, not an obligation. By [September 30, 2030], Tenant will give Landlord either (a) a written purchase plan stating what it intends to buy (the inn alone, or the inn and the Yellow House), how it expects to finance the purchase, and its target closing date, or (b) written notice that the business will not support a purchase. If Tenant gives notice under (b), or gives neither by that date and does not cure within thirty (30) days after Landlord's reminder, the Option ends and the Lease continues to the Lease Expiration Date.
+**I.5 Purchase Plan.** The Option is Tenant's right, not an obligation.
 
-**I.6 Exercise and Closing.** Tenant may exercise the Option by written notice to Landlord at any time after the Purchase Price is set and on or before [June 30, 2031], as long as no Event of Default exists. Closing takes place by December 31, 2031, or by the end of any extension under Article 3.06. The Purchase Price does not change after it is set. [Earnest money, title, closing costs, and any seller financing: to be agreed.]
+- **(a) First checkpoint.** By [September 30, 2030], Tenant gives Landlord one of the following in writing: (i) a purchase plan stating what it intends to buy (the inn alone, or the inn and the Yellow House), how it expects to finance the purchase, and its target closing date; (ii) notice that it defers its decision; or (iii) notice that the business will not support a purchase.
+- **(b) Second checkpoint.** If Tenant defers, then by [March 31, 2031] Tenant gives Landlord either a purchase plan or notice that the business will not support a purchase.
+- **(c) If Tenant declines.** If Tenant gives notice that the business will not support a purchase, or misses a checkpoint and does not cure within thirty (30) days after Landlord's reminder, the Option ends. The Lease continues, and Tenant keeps the right to match in Section I.8.
+
+**I.6 Exercise and Closing.** Tenant may exercise the Option by written notice to Landlord at any time after the Purchase Price is set and on or before [June 30, 2031], as long as no Event of Default exists. Closing takes place by December 31, 2031. [If Tenant has exercised the Option and closing is delayed for reasons other than Tenant's default, closing may take place up to June 30, 2032, with the inflation adjustment in Section I.3(a) continuing to the closing date.] Otherwise the Purchase Price does not change after it is set. [Earnest money, title, closing costs, and any seller financing: to be agreed.]
 
 **I.7 Protecting the Option.** The Option binds Landlord's successors and any buyer of the property. Any right of first refusal Landlord grants to an owner of the Yellow House (Exhibit J) must exclude a sale to Tenant under this Option.
+
+**I.8 Right to Match.** If the Option ends without a purchase, then for the rest of the Term, including the Renewal Term, Landlord will not sell the property without first giving Tenant written notice of the price and terms of any offer Landlord is prepared to accept. Tenant has thirty (30) days to agree in writing to buy on the same price and terms. If Tenant does not, Landlord may complete that sale within one hundred eighty (180) days, subject to this Lease. This Section does not apply to a transfer to Landlord's family members or to an entity they own, which takes subject to this Lease and this Section.
 
 ---
 
