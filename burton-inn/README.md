@@ -93,6 +93,6 @@ for Courthouse Square leases.
 - Side Agreement date (Section 1.4); King County tax parcel number (Exhibit A).
 - Section 14 details: septic split and agreement, alley description, Yellow House operating standards.
 - Zoning: Mark Rowe (King County) feedback; the B&B-as-operator-residence path; the sunroom violation.
-- Exhibit I blanks: appraiser, conversion rate, cap, inflation measure, last exercise date, closing terms.
-- Extension (Article 3.06) and how the Side Agreement refund works under a five-year term.
+- Section 13 blanks: appraiser, conversion rate, cap, inflation measure, checkpoint and exercise dates, closing terms.
+- Arbitration service (Section 12.3).
 - Tom's acceptance of the 10% / $1,650 Tier Two terms.
