@@ -62,7 +62,7 @@
 
 - **(a) Notice.** Tenant gives Landlord written notice by December 31, 2030. Tenant may renew only if no Event of Default exists when it gives notice or when the Renewal Term begins.
 - **(b) Same terms, except rent.** The Renewal Term is on the terms of this Lease, except that Base Rent Tier Two for the Renewal Term is renegotiated under paragraph (c). Base Rent Tier One does not change.
-- **(c) Rent renegotiation.** After Tenant's notice, the parties will negotiate in good faith the Tier Two percentage and minimum for the Renewal Term, in light of the business's record and rents for comparable properties. [If they have not agreed by June 30, 2031, the percentage stays at ten percent (10%) and the Minimum Tier Two Rent is adjusted for inflation from January 1, 2028 to January 1, 2032.]
+- **(c) Rent renegotiation.** After Tenant's notice, the parties will negotiate in good faith the Tier Two percentage and minimum for the Renewal Term, in light of the business's record and rents for comparable properties. If they have not agreed by June 30, 2031, the percentage stays at ten percent (10%) and the Minimum Tier Two Rent is adjusted for inflation from January 1, 2028 to January 1, 2032.
 - **(d) Separate from the purchase.** The Renewal Term does not extend the Option to Purchase, which runs on its own dates under Exhibit I. During the Renewal Term Tenant has the right to match in Exhibit I, Section I.8.
 
 **3.07 Lease Years.** Lease Year 1 runs from the Lease Start Date through December 31, 2027. Each later Lease Year is a calendar year (January 1 through December 31). Lease Years are fixed and do not move if opening is delayed.
