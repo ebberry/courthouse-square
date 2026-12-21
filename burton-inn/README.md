@@ -12,7 +12,7 @@ a whole-building, single-tenant **Two-Tier Value-Sharing Lease©** between The B
 `workbook.md` → `workbook.pdf` / `workbook.docx` (`python3 tools/build_burton_workbook.py`): the
 terms to agree or discuss with the Landlord, one item at a time (proposed · why · discuss ·
 Landlord's view · agreed). It is safe to share with the Landlord: it holds Tenant's proposals but
-no fallback positions. Once the terms are agreed, they go into `terms-sheet.md` (Section 1/3).
+no fallback positions. Once the terms are agreed, they go into `lease.md`.
 
 ## Operating budget (Exhibit D)
 
@@ -49,47 +49,49 @@ written as information, not a pitch.
 time from the Exhibit D model in `tools/build_burton_budget.py`, so the two documents always agree.
 To change a number, change the model inputs and rebuild both.
 
-## Structure (three sections; only Section 1/3 varies)
+## Structure (one standalone lease)
 
-- **Section 1/3** — `terms-sheet.md`. Articles 1–9 (Parties · Premises · Term · Rent and Financial
-  Obligations · Use · Notices and Payment · Special Provisions · Incorporation and Exhibits ·
-  Execution), signatures with e-sign anchors (`/sn1/`…`/ds2/`), and Exhibits **A** Legal
-  Description · **B** Site Plan · **C** Unit Allocations (omitted) · **D** Annual Budget (Tier One) ·
-  **E** Landlord Work Letter · **F** Guaranty (omitted) · **G** Additional Site Rules (omitted) ·
-  **H** Addendum · **I** Option to Purchase · **J** Shared Septic, Alley, and Yellow House.
-  **Every deal-specific term lives in this one file.** Draft v0.16, December 21, 2026.
-- **Sections 2/3 & 3/3** — `forms/two-tier-v2.1.md` (Standard Lease Terms + Definitions & Glossary
-  Terms, Version 2.1, September 19, 2026), transcribed word-for-word from the Courthouse Square
-  Two-Tier Lease v2.2 and attached **unchanged**. Do not edit it for this deal. Every departure is
-  made in **Exhibit H (Addendum)**, and each item names the Section 2/3 Article it modifies (listed
-  in Article 7.01). That way Sections 2/3 and 3/3 stay identical across leases.
+`lease.md` is the whole lease: a single-tenant, whole-building lease directly between the owner and
+the tenant. Draft v1.0, December 21, 2026. It keeps the Two-Tier rent structure and the owner's
+standard protections from the Two-Tier form (late charges, insurance limits, liens, casualty,
+default, holdover, lender and estoppel terms), and leaves out the multi-tenant parts that do not
+apply (CAM charges, proportionate share, escrow and reconciliation, relocation, recapture, security
+deposit, guaranty, site rules). Sections: 1 Parties and Property · 2 Term and Renewal · 3 Rent ·
+4 Books, Reports, and Landlord's Inspection · 5 Use and Operating Standards · 6 Condition, Repairs,
+and Improvements · 7 Utilities, Insurance, and Indemnity · 8 Zoning, Permits, and Opening ·
+9 Casualty and Condemnation · 10 Transfers, Entry, and Lenders · 11 Default and Remedies ·
+12 Resolving Disputes · 13 Path to Purchase · 14 Shared Septic, Alley, and Yellow House ·
+15 General; Exhibits A Legal Description · B Landlord's Work · C Tier One Budget.
+
+The earlier three-section draft (Section 1/3 `terms-sheet.md` v0.16 on top of the shared form
+`forms/two-tier-v2.1.md`) is kept in `archive/two-tier-draft/`. The shared form stays in `forms/`
+for Courthouse Square leases.
 
 ## The economics
 
 - **Tier One (operating costs, NNN):** Tenant pays taxes, Landlord's building insurance, and routine
-  upkeep at actual cost (about $19,500/yr; Exhibit D), plus all utilities directly. There is no
+  upkeep at actual cost (about $21,300/yr; Exhibit C), plus all utilities directly. There is no
   management fee and no escrow account.
 - **Tier Two (Landlord Investment):** the greater of **$1,650/month** (from Jan 1, 2028; none in
   Lease Year 1) or **10% of Gross Revenue** for the Lease Year. The minimum is paid monthly. The
   percentage is paid quarterly by Apr 30 / Jul 31 / Oct 31 / Jan 31, with a true-up by March 31.
 - **Term:** five years, signing through Dec 31, 2031. Lease Years are calendar years, except that
-  Lease Year 1 runs from signing through Dec 31, 2027. A short extension (up to two years) is proposed
-  only if the purchase has not closed.
-- **Option to Purchase (Exhibit I):** price = as-is appraisal at signing, adjusted for inflation at a
+  Lease Year 1 runs from signing through Dec 31, 2027. Tenant may renew once for five years
+  (2032-2036) with Tier Two renegotiated; the renewal is separate from the purchase option.
+- **Option to Purchase (Section 13):** price = as-is appraisal at signing, adjusted for inflation at a
   spring-2030 value review, plus half of any excess of rent-based value, capped at 10% ("capped
   share"). Tenant may include the Yellow House parcel. Rate, cap, and appraiser are still blank.
 
 ## Build
 
-- `python3 tools/build_burton_lease.py` → `terms-sheet.pdf` (Section 1/3 with its Exhibits) and
-  `lease.pdf` (the full package: Section 1/3, then Sections 2/3 & 3/3). The footer version comes
-  from the `**Draft v0.16 — …**` line.
-- `python3 tools/build_burton_docx.py` → `lease.docx` for redlining. **Redline Section 1/3 only.**
+- `python3 tools/build_burton_lease.py` → `lease.pdf`. The footer version comes from the
+  `**Draft v1.0 — …**` line.
+- `python3 tools/build_burton_docx.py` → `lease.docx` for redlining.
 
 ## Open before signing
 
-- Side Agreement date (Article 8.01); King County tax parcel number (Exhibit A); site plan (Exhibit B).
-- Exhibit J details: septic split and agreement, alley description, Yellow House operating standards.
+- Side Agreement date (Section 1.4); King County tax parcel number (Exhibit A).
+- Section 14 details: septic split and agreement, alley description, Yellow House operating standards.
 - Zoning: Mark Rowe (King County) feedback; the B&B-as-operator-residence path; the sunroom violation.
 - Exhibit I blanks: appraiser, conversion rate, cap, inflation measure, last exercise date, closing terms.
 - Extension (Article 3.06) and how the Side Agreement refund works under a five-year term.

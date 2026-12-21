@@ -2,17 +2,13 @@
 # Build the Burton Inn lease document set, reusing the house document style
 # (fonts, styles, markdown renderer, numbered footer) from build_lease_docs.py.
 #
-# Architecture (Two-Tier Value-Sharing Lease, keep Sections 2/3 & 3/3 identical):
-#   - Section 1/3 = burton-inn/terms-sheet.md  (Articles 1-9, signatures, and
-#               Exhibits A-J; Exhibit H, Addendum, carries every modification of
-#               Section 2/3, each citing the Article it modifies).
-#   - Sections 2/3 & 3/3 = forms/two-tier-v2.1.md  (Standard Lease Terms +
-#               Definitions & Glossary Terms, Version 2.1, September 19, 2026) —
-#               the shared form, reused VERBATIM, never copied or edited here.
+# The lease is one standalone document, burton-inn/lease.md: a whole-building,
+# single-tenant lease that keeps the Two-Tier rent structure and the owner's
+# standard protections but no longer incorporates the shared multi-tenant form
+# (forms/two-tier-v2.1.md). The earlier three-section draft is kept in
+# burton-inn/archive/two-tier-draft/.
 #
-# Outputs:
-#   - burton-inn/terms-sheet.pdf   Section 1/3 alone (with Exhibits)
-#   - burton-inn/lease.pdf         full package: Section 1/3, then Sections 2/3 & 3/3
+# Output: burton-inn/lease.pdf
 
 import re
 from reportlab.lib.pagesizes import letter
@@ -61,21 +57,10 @@ def build(story, out, title, footer):
 
 
 if __name__ == '__main__':
-    with open(BDIR + '/terms-sheet.md') as f:
-        ts_md = f.read()
-    with open(STANDARD_FORM) as f:
-        form_md = f.read()          # Sections 2/3 & 3/3, verbatim v2.1
-    ver = version_of(ts_md)         # Section 1/3 draft version (the form carries its own v2.1 stamp)
-    check_glyphs(ts_md, form_md)
-
-    # Section 1/3 on its own.
-    build(house.md_to_story(ts_md), BDIR + '/terms-sheet.pdf',
-          'The Burton Inn — Section 1/3',
-          f'The Burton Inn — Section 1/3    {ver}')
-
-    # Full signable package: Section 1/3, then Sections 2/3 & 3/3 on a fresh
-    # page, with continuous page numbering.
-    build(house.md_to_story(ts_md) + [PageBreak()] + house.md_to_story(form_md),
-          BDIR + '/lease.pdf',
-          'The Burton Inn — Two-Tier Value-Sharing Lease',
-          f'The Burton Inn — Two-Tier Lease    {ver}')
+    with open(BDIR + '/lease.md') as f:
+        md = f.read()
+    ver = version_of(md)
+    check_glyphs(md)
+    build(house.md_to_story(md), BDIR + '/lease.pdf',
+          'The Burton Inn Lease',
+          f'The Burton Inn Lease    {ver}')

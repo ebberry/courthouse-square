@@ -85,15 +85,12 @@ def style_document(doc):
 
 
 if __name__ == '__main__':
-    with open(BDIR + '/terms-sheet.md') as f:
-        ts = f.read()
-    with open(ROOT + '/forms/two-tier-v2.1.md') as f:
-        form = f.read()          # Sections 2/3 & 3/3, verbatim v2.1
+    with open(BDIR + '/lease.md') as f:
+        md = f.read()
 
     doc = Document()
     style_document(doc)
-    first = emit(doc, ts, first=True)
-    emit(doc, form, first=first)
+    emit(doc, md, first=True)
 
     out = BDIR + '/lease.docx'
     doc.save(out)
