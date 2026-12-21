@@ -1,7 +1,7 @@
 # The Burton Inn Lease
 
 **Two-Tier Value-Sharing Lease© — 24007 Vashon Highway SW, Vashon (Burton), Washington 98070**
-**Draft v0.14 — November 13, 2026 — five-year term; purchase price set by appraisal and a Year 3 value review**
+**Draft v0.15 — December 21, 2026 — five-year term; ten percent of gross revenue with a minimum; purchase planning after Lease Year 3; books, operating standards, and arbitration**
 
 > *Section 1/3, including its Exhibits, incorporates Sections 2/3 and 3/3 (Version 2.1, September 19, 2026), which are attached and apply unchanged. Section 1/3 governs Sections 2/3 and 3/3 if any conflict arises. Capitalized terms have the meanings assigned in Section 3/3 unless specifically defined here.*
 
@@ -9,9 +9,11 @@
 
 - **What is leased:** the whole Burton Inn building and grounds, to a single tenant.
 - **How long:** five years, through December 31, 2031. Years 1–3 establish the business; Years 4–5 are for completing the purchase.
-- **Tier One (property costs):** Tenant pays the property's taxes, insurance, and routine upkeep at actual cost (about $19,500 a year today), and all utilities directly. Landlord's costs of owning the building are covered.
+- **Tier One (property costs):** Tenant pays the property's taxes, insurance, and routine upkeep at actual cost (about $21,300 a year), and all utilities directly. Landlord's costs of owning the building are covered.
 - **Tier Two (Landlord's return):** Landlord receives ten percent (10%) of the inn's gross revenue, with a guaranteed minimum of $1,650 a month starting January 1, 2028. Landlord's return rises and falls with the business.
-- **Option to buy:** Tenant may buy the inn, or the inn and the Yellow House together. The price is set by an independent appraisal at signing and a value review after Lease Year 3 (Exhibit I).
+- **Path to purchase:** After Lease Year 3 the parties meet, set the price by the agreed method, and Tenant says whether the business will support a purchase. Tenant may buy the inn, or the inn and the Yellow House together (Exhibit I).
+- **Landlord's oversight:** Tenant sends a revenue report each month and a certified statement each year. Landlord may inspect the books, and Tenant must run the business to stated standards (Exhibit H, Sections 5 and 6).
+- **Disputes:** The parties talk first, then mediate, then go to binding arbitration in King County (Exhibit H, Section 18).
 - **Improvements:** Tenant funds about $98,000 of fit-out, which stays with the building. Landlord installs fire suppression and HVAC (about $50,000).
 
 ---
@@ -28,7 +30,7 @@
 
 **1.04 Brokers.** None. Each party's representation and indemnity are set forth in Section 2/3 Article 17.03.
 
-**1.05 Good Faith Deposit.** Intentionally omitted. (The $70,000 rent advance is addressed in Article 4.09.)
+**1.05 Good Faith Deposit.** Intentionally omitted. (The $70,000 advance is addressed in Article 4.09.)
 
 ### Article 2: Premises
 
@@ -64,7 +66,7 @@
 
 **4.01 Lease Type.** Two-Tier Value-Sharing Lease, Triple Net (NNN). Base Rent Tier One covers the property's operating costs (Article 4.02). Base Rent Tier Two is the Landlord Investment, paid as a share of Gross Revenue with a monthly minimum (Article 4.03). Together they constitute Base Rent; every other amount payable by Tenant is Additional Rent.
 
-**4.02 Base Rent Tier One (Operational Costs).** Tenant pays, at actual cost and without markup or management fee, the property taxes and assessments on the Premises, Landlord's building insurance premiums, and routine maintenance and upkeep, as set out in Exhibit H, Section 2. There is no Escrow Account. Current estimate: about $19,500 per year (about $1,625 per month), per the Annual Budget attached as Exhibit D. Tenant's audit rights are set forth in Section 2/3 Article 1.07.
+**4.02 Base Rent Tier One (Operational Costs).** Tenant pays, at actual cost and without markup or management fee, the property taxes and assessments on the Premises, Landlord's building insurance premiums, and routine maintenance and upkeep, as set out in Exhibit H, Section 2. There is no Escrow Account. Current estimate: about $21,300 per year (about $1,775 per month), per the Annual Budget attached as Exhibit D. Tenant's audit rights are set forth in Section 2/3 Article 1.07.
 
 **4.03 Base Rent Tier Two (Landlord Investment).** For each Lease Year, Landlord receives the greater of (a) the Minimum Tier Two Rent or (b) ten percent (10%) of Gross Revenue. Mechanics, the definition of Gross Revenue, and reporting are in Exhibit H, Sections 3 through 5.
 
@@ -84,7 +86,7 @@
 
 **4.08 NNN Variation.** Elected. Under Section 2/3 Article 1.05, Exhibit H, Sections 1 and 2 modify Section 2/3 Article 1 as stated there.
 
-**4.09 Rent Advance.** Tenant paid Landlord $70,000 as a rent advance under the Side Agreement (Article 8.01). It is credited and, where applicable, refunded as the Side Agreement provides (see Exhibit H, Section 15).
+**4.09 Advance.** Tenant advanced Landlord $70,000 under the Side Agreement (Article 8.01). Landlord repays it, or it is credited against Rent, as set out in Exhibit H, Section 15.
 
 ### Article 5: Use of Premises
 
@@ -120,8 +122,8 @@
 - **(2) Triple-Net Costs — Base Rent Tier One** (modifies Section 2/3 Articles 1.03 through 1.06, 5.02, and 6.01).
 - **(3) How Tier Two Is Paid** (modifies Section 2/3 Article 1.01).
 - **(4) Gross Revenue** (new).
-- **(5) Reports and Landlord's Audit** (new; Section 2/3 Article 1.07 continues to apply to Tier One).
-- **(6) Operating** (new).
+- **(5) Books, Reports, and Landlord's Inspection** (new; Section 2/3 Article 1.07 continues to apply to Tier One).
+- **(6) Operating Standards** (new).
 - **(7) Maintenance, Repairs, and Replacements** (modifies Section 2/3 Articles 1.03(e), 4.01, 4.02, and 4.03).
 - **(8) Tenant's Fit-Out** (modifies Section 2/3 Article 4.04).
 - **(9) Zoning, Permits, and Opening** (modifies Section 2/3 Article 3.01).
@@ -130,9 +132,10 @@
 - **(12) Landlord's Entry** (modifies Section 2/3 Article 11.01).
 - **(13) Site Rules and Signage** (modifies Section 2/3 Articles 19.04, 19.06, and 20.01).
 - **(14) Casualty and Holding Over** (modifies Section 2/3 Articles 7.01, 7.02, and 13.01).
-- **(15) Rent Advance** (new).
+- **(15) Advance** (new).
 - **(16) Default Damages** (modifies Section 2/3 Article 9.04).
 - **(17) Lender, Notary, and Recording** (modifies Section 2/3 Articles 10.01 and 18.09).
+- **(18) Resolving Disputes** (modifies Section 2/3 Article 16).
 
 **7.02 Option to Purchase.** Landlord grants Tenant the Option to Purchase in Exhibit I.
 
@@ -214,8 +217,12 @@ Tenant's good-faith estimate of the Tier One costs it will pay at actual cost un
 
 - Property taxes and assessments: about $8,500 per year.
 - Landlord's building insurance: about $6,500 per year.
-- Routine maintenance and upkeep: about $375 per month ($4,500 per year).
-- **Total: about $19,500 per year (about $1,625 per month).**
+- Cleaning and maintenance: about $1,200 per year.
+- Fire and safety: about $600 per year.
+- HVAC maintenance and repairs: about $900 per year.
+- Landscaping and grounds: about $2,400 per year.
+- General repairs: about $1,200 per year.
+- **Total: about $21,300 per year (about $1,775 per month).**
 
 Utilities are paid directly by Tenant (Article 4.07) and are not part of this budget.
 
@@ -261,9 +268,25 @@ This Addendum is part of Section 1/3 and controls over Sections 2/3 and 3/3 wher
 
 **4. Gross Revenue (new).** "Gross Revenue" means all revenue from business conducted at or from the Premises — whether received in cash, by card, electronically, or through booking platforms, ticketing services, or other intermediaries (without deducting their fees) — including lodging, food and beverage, tickets, pop-up and takeaway sales, commissary and kitchen rental, venue and private-event fees, and merchandise. It is measured from receipts, with no expense deductions. It does not include: sales, lodging, liquor, and similar taxes collected and paid to the government; refunds, credits, and voided transactions; tips paid over to employees; insurance or condemnation proceeds; deposits until applied or forfeited; or proceeds from selling used furniture, fixtures, or equipment.
 
-**5. Reports and Landlord's Audit (new; Section 2/3 Article 1.07 continues to apply to Tier One).** Within twenty (20) days after each month, Tenant sends Landlord that month's Gross Revenue (a point-of-sale report is sufficient). Tenant keeps its point-of-sale and booking records for three (3) years. Once per Lease Year, on fifteen (15) days' notice, Landlord or its accountant may audit those records for the two (2) prior Lease Years. Tenant pays any shortfall found, with interest at the Section 2/3 Article 1.02 rate, within thirty (30) days; if Gross Revenue was understated by more than ten percent (10%) for a Lease Year, Tenant also pays Landlord's reasonable audit cost. Records and audit results are confidential under Section 2/3 Article 18.08.
+**5. Books, Reports, and Landlord's Inspection (new; Section 2/3 Article 1.07 continues to apply to Tier One).**
 
-**6. Operating (new).** Once guest rooms have reopened, Tenant will keep the business operating in the ordinary course, except for closures for fit-out, casualty, condemnation, repairs, permits, or Force Majeure, and seasonal closures of up to six (6) weeks per Lease Year in total. No minimum revenue is required; if revenue falls, Tier Two falls with it, down to the minimum.
+- **(a) Books.** Tenant keeps complete and accurate books for the business at the Premises, on a consistent accounting basis. Every sale is recorded through Tenant's point-of-sale or booking system, and the business's receipts are deposited in bank accounts used for the business. Tenant keeps these records for four (4) years.
+- **(b) Monthly report.** Within twenty (20) days after each month, Tenant sends Landlord that month's Gross Revenue by line of business (a point-of-sale report is sufficient).
+- **(c) Annual statement.** With the certified annual Gross Revenue statement under Section 3(d), Tenant sends Landlord the business's profit and loss statement for the Lease Year.
+- **(d) Inspection.** Up to twice per Lease Year, on ten (10) business days' notice and during business hours, Landlord or its accountant may inspect and copy Tenant's records of Gross Revenue for the current Lease Year and the two (2) prior Lease Years: point-of-sale and booking-platform reports, bank deposit records, and sales, lodging, and liquor tax returns. Tenant will also show, on request, proof that the taxes, insurance, and licenses in Section 6(b) are current. Inspection may be in person or by electronic copies.
+- **(e) Shortfall.** Tenant pays any shortfall found, with interest at the Section 2/3 Article 1.02 rate, within thirty (30) days. If Gross Revenue was understated by more than five percent (5%) for a Lease Year, Tenant also pays Landlord's reasonable inspection cost.
+- **(f) Confidentiality.** Records and inspection results are confidential under Section 2/3 Article 18.08. Landlord may share them with its accountant, attorney, lender, and family members who hold an interest in Landlord.
+- **(g) Disagreement.** A disagreement about the books or Gross Revenue is resolved under Section 18.
+
+**6. Operating Standards (new).**
+
+- **(a) Keep operating.** Once guest rooms have reopened, Tenant will keep the business operating in the ordinary course, except for closures for fit-out, casualty, condemnation, repairs, permits, or Force Majeure, and seasonal closures of up to six (6) weeks per Lease Year in total.
+- **(b) Run it properly.** Tenant will run the business in a sound and reputable manner; keep its lodging, food, liquor, and business licenses in good standing; pay when due its sales, lodging, liquor, and payroll taxes, its employees, and its suppliers, so that no lien attaches to the Premises; and keep the insurance this Lease requires.
+- **(c) No diverted revenue.** All business conducted at or from the Premises is counted in Gross Revenue. Tenant will not move sales to another place or company to reduce Gross Revenue. Goods and services provided to Tenant's owners or affiliates are counted at their ordinary price, except staff meals and ordinary promotional items.
+- **(d) Notice of trouble.** Tenant will tell Landlord within ten (10) days after it receives notice of a license suspension or violation, a tax lien or delinquency, an insurance cancellation, or a claim of more than $25,000 concerning the Premises, and before any unplanned closure of more than fourteen (14) days.
+- **(e) Annual review.** Once each Lease Year, after the annual statement is delivered, the parties will meet to review the year's results and the plans for the next year.
+- **(f) Tenant's judgment.** Tenant decides the menu, prices, hours, staffing, and marketing. No minimum revenue is required; if revenue falls, Tier Two falls with it, down to the minimum. Disappointing results are not by themselves a failure to meet these standards.
+- **(g) If Landlord has a concern.** If Landlord believes in good faith that Tenant is not meeting this Section 6 to Landlord's detriment, Landlord gives Tenant written notice describing the concern. Tenant responds in writing within fifteen (15) days, and the parties meet within thirty (30) days after the notice. Tenant then has sixty (60) days to correct a failure, or longer if it has started and is diligently pursuing the correction. If the parties disagree about whether there is a failure or whether it has been corrected, either may take the matter to Section 18. The arbitrator may order Tenant to comply, award Landlord its actual loss, and, if Tenant does not correct a material failure within the time the arbitrator sets, declare an Event of Default.
 
 **7. Maintenance, Repairs, and Replacements (modifies Section 2/3 Articles 1.03(e), 4.01, 4.02, and 4.03).** Tenant maintains the entire Premises — interior, exterior, grounds, parking, and building systems — in clean, safe, working condition, including routine HVAC servicing by a licensed contractor. At Landlord's own cost, not passed through to Tenant: (a) Landlord maintains and repairs the roof, foundation, and structure; (b) Landlord performs the Landlord's Work in Exhibit E; and (c) Landlord replaces the fire suppression system and the HVAC when needed, unless the replacement is caused by Tenant's misuse. Septic costs are as stated in Exhibit J.
 
@@ -286,11 +309,21 @@ This Addendum is part of Section 1/3 and controls over Sections 2/3 and 3/3 wher
 
 **14. Casualty and Holding Over (modifies Section 2/3 Articles 7.01, 7.02, and 13.01).** During any abatement under Article 7.01 or 7.02, the monthly minimum abates in the same proportion, and ten percent (10%) continues to apply to whatever Gross Revenue is earned. For Article 13.01, the monthly Base Rent Tier Two "in effect" is the greater of the monthly minimum or one-twelfth of the Tier Two paid for the twelve (12) months before expiration.
 
-**15. Rent Advance (new).** Tenant paid Landlord $70,000 as a rent advance under the Side Agreement. It is credited against Rent, and the stated portion is refundable, as the Side Agreement provides. [To be confirmed: how the refund applies under a five-year Term.] If Tenant buys the property under Exhibit I, any part of the advance not yet credited or refunded is credited toward the Purchase Price.
+**15. Advance (new).** Tenant advanced Landlord $70,000 under the Side Agreement to pay for building systems work. Landlord will repay it by March 31, 2027, on the Side Agreement's terms. Any part not repaid by then is credited against Rent as it comes due until it is used up. If Tenant buys the property under Exhibit I, any part not yet repaid or credited is credited toward the Purchase Price.
 
 **16. Default Damages (modifies Section 2/3 Article 9.04).** In calculating damages, Base Rent Tier Two for future periods is deemed to equal the average annual Tier Two paid for the thirty-six (36) months before the default (or the actual period, if shorter), but not less than the minimum.
 
 **17. Lender, Notary, and Recording (modifies Section 2/3 Articles 10.01 and 18.09).** As a condition of subordinating this Lease to any future mortgage, the lender must sign a commercially reasonable non-disturbance agreement recognizing this Lease, including the rent structure and the Option to Purchase, so long as no Event of Default exists. Because the Term exceeds two (2) years, the parties will sign this Lease before a notary. Notwithstanding Article 18.09, either party may record a memorandum of this Lease and of the Option to Purchase (omitting economic terms) at its own cost.
+
+**18. Resolving Disputes (modifies Section 2/3 Article 16).**
+
+- **(a) Talk first.** A party with a dispute under this Lease gives the other written notice. The principals of Landlord and Tenant meet within fifteen (15) days to try to resolve it.
+- **(b) Mediation.** If the dispute is not resolved within thirty (30) days after the notice, either party may require mediation in King County with a mediator the parties agree on, to be held within forty-five (45) days. The parties share the mediator's fee equally.
+- **(c) Arbitration.** A dispute not resolved by mediation is decided by binding arbitration before one arbitrator in King County, under the Washington Uniform Arbitration Act (RCW 7.04A), administered by [JAMS, Seattle] under its streamlined rules. The arbitrator will have experience with commercial leases. The decision is final, and judgment on it may be entered in King County Superior Court.
+- **(d) What is covered.** Arbitration covers every dispute under this Lease, including disputes about the books and records, Gross Revenue, Rent, the operating standards in Section 6, and the Purchase Price under Exhibit I, except as stated in paragraph (e).
+- **(e) Courts.** Landlord may bring an unlawful detainer action in King County Superior Court to recover possession for nonpayment of Rent that Tenant does not dispute in good faith, or after an arbitrator has declared an Event of Default. Either party may ask a court for an order to prevent immediate and irreparable harm while arbitration is pending.
+- **(f) Keep performing.** While a dispute is pending, both parties keep performing this Lease, and Tenant keeps paying all Rent that is not in dispute.
+- **(g) Costs.** The arbitrator's fees are shared equally unless the arbitrator decides otherwise. The prevailing party recovers its reasonable attorney fees under Section 2/3 Article 16.01. Section 2/3 Article 16.02 continues to apply to any matter in court.
 
 ---
 
@@ -302,7 +335,7 @@ This Addendum is part of Section 1/3 and controls over Sections 2/3 and 3/3 wher
 
 **I.2 Today's Value.** Before or promptly after the Lease Start Date, an independent appraiser accepted by both parties [name; cost shared equally] will appraise the property in its condition on the Lease Start Date, before Tenant's fit-out (the "Baseline Value").
 
-**I.3 Value Review.** By April 30, 2030, after Tenant delivers its annual statement for Lease Year 3, the parties will meet and set the Purchase Price as follows:
+**I.3 Value Review.** By April 30, 2030, after Tenant delivers its annual statement for Lease Year 3, the parties will meet to review the three-year record and set the Purchase Price as follows:
 
 - **(a) Adjusted Baseline.** The Baseline Value, adjusted for inflation from the Lease Start Date to December 31, 2029 [by the Consumer Price Index for the Seattle area].
 - **(b) Rent-Based Value.** The average annual Base Rent Tier Two paid for Lease Years 2 and 3, divided by [____] percent.
@@ -311,9 +344,11 @@ This Addendum is part of Section 1/3 and controls over Sections 2/3 and 3/3 wher
 
 **I.4 Yellow House.** If Landlord owns the neighboring Yellow House parcel when Tenant exercises the Option, Tenant may elect to buy it together with the property. Its price is its appraised value on the Lease Start Date, set by the same appraiser and adjusted for inflation as in Section I.3(a). No Rent-Based Value applies to it.
 
-**I.5 Exercise and Closing.** Tenant may exercise the Option by written notice to Landlord at any time after the Purchase Price is set and on or before [June 30, 2031], as long as no Event of Default exists. Closing takes place by December 31, 2031, or by the end of any extension under Article 3.06. The Purchase Price does not change after it is set. [Earnest money, title, closing costs, and any seller financing: to be agreed.]
+**I.5 Purchase Plan.** The Option is Tenant's right, not an obligation. By [September 30, 2030], Tenant will give Landlord either (a) a written purchase plan stating what it intends to buy (the inn alone, or the inn and the Yellow House), how it expects to finance the purchase, and its target closing date, or (b) written notice that the business will not support a purchase. If Tenant gives notice under (b), or gives neither by that date and does not cure within thirty (30) days after Landlord's reminder, the Option ends and the Lease continues to the Lease Expiration Date.
 
-**I.6 Protecting the Option.** The Option binds Landlord's successors and any buyer of the property. Any right of first refusal Landlord grants to an owner of the Yellow House (Exhibit J) must exclude a sale to Tenant under this Option.
+**I.6 Exercise and Closing.** Tenant may exercise the Option by written notice to Landlord at any time after the Purchase Price is set and on or before [June 30, 2031], as long as no Event of Default exists. Closing takes place by December 31, 2031, or by the end of any extension under Article 3.06. The Purchase Price does not change after it is set. [Earnest money, title, closing costs, and any seller financing: to be agreed.]
+
+**I.7 Protecting the Option.** The Option binds Landlord's successors and any buyer of the property. Any right of first refusal Landlord grants to an owner of the Yellow House (Exhibit J) must exclude a sale to Tenant under this Option.
 
 ---
 

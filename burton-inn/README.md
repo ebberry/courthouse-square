@@ -57,7 +57,7 @@ To change a number, change the model inputs and rebuild both.
   Description · **B** Site Plan · **C** Unit Allocations (omitted) · **D** Annual Budget (Tier One) ·
   **E** Landlord Work Letter · **F** Guaranty (omitted) · **G** Additional Site Rules (omitted) ·
   **H** Addendum · **I** Option to Purchase · **J** Shared Septic, Alley, and Yellow House.
-  **Every deal-specific term lives in this one file.** Draft v0.14, November 13, 2026.
+  **Every deal-specific term lives in this one file.** Draft v0.15, December 21, 2026.
 - **Sections 2/3 & 3/3** — `forms/two-tier-v2.1.md` (Standard Lease Terms + Definitions & Glossary
   Terms, Version 2.1, September 19, 2026), transcribed word-for-word from the Courthouse Square
   Two-Tier Lease v2.2 and attached **unchanged**. Do not edit it for this deal. Every departure is
@@ -83,7 +83,7 @@ To change a number, change the model inputs and rebuild both.
 
 - `python3 tools/build_burton_lease.py` → `terms-sheet.pdf` (Section 1/3 with its Exhibits) and
   `lease.pdf` (the full package: Section 1/3, then Sections 2/3 & 3/3). The footer version comes
-  from the `**Draft v0.14 — …**` line.
+  from the `**Draft v0.15 — …**` line.
 - `python3 tools/build_burton_docx.py` → `lease.docx` for redlining. **Redline Section 1/3 only.**
 
 ## Open before signing
