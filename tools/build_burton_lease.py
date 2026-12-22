@@ -16,6 +16,7 @@ from reportlab.lib.units import inch
 from reportlab.platypus import SimpleDocTemplate, PageBreak, CondPageBreak
 
 import build_lease_docs as house
+import lease_marks as marks
 
 ROOT = house.ROOT
 BDIR = ROOT + '/burton-inn'
@@ -47,6 +48,21 @@ def check_glyphs(*mds):
                          "(would render as tofu). Replace them:\n" + "\n".join(lines))
 
 
+def highlighted_story(md):
+    """Render the lease with yellow numbers and blue blanks (see lease_marks.py)."""
+    plain = house.inline
+
+    def inline(text):
+        return (plain(text).replace(marks.NUM, '<font backColor="#fff176">')
+                           .replace(marks.BLANK, '<font backColor="#a9dcf5">')
+                           .replace(marks.END, '</font>'))
+    house.inline = inline
+    try:
+        return house.md_to_story(marks.mark_all(md))
+    finally:
+        house.inline = plain
+
+
 def keep_headings(story):
     """Start a new page when a section heading would be stranded at the bottom."""
     out = []
@@ -71,6 +87,6 @@ if __name__ == '__main__':
         md = f.read()
     ver = version_of(md)
     check_glyphs(md)
-    build(keep_headings(house.md_to_story(md)), BDIR + '/lease.pdf',
+    build(keep_headings(highlighted_story(md)), BDIR + '/lease.pdf',
           'The Burton Inn Lease',
           f'The Burton Inn Lease    {ver}')

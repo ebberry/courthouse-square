@@ -3,7 +3,7 @@
 **Whole-building lease between The Burton Landing LLC and eBerry LLC**
 **Draft v1.1 — December 22, 2026 — standalone lease for the Burton Inn; replaces the three-section Two-Tier draft v0.16**
 
-> *This is a complete lease for one tenant renting the whole building directly from its owner. It keeps the Two-Tier rent structure and the owner's standard protections, and leaves out the multi-tenant provisions that do not apply here. Bracketed items are to be agreed before signing.*
+> *This is a complete lease for one tenant renting the whole building directly from its owner. It keeps the Two-Tier rent structure and the owner's standard protections, and leaves out the multi-tenant provisions that do not apply here. Yellow marks numbers to review. Blue marks blanks to fill in before signing.*
 
 **THE DEAL IN BRIEF** *(a summary only; the Sections below control)*
 

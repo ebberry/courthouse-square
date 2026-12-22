@@ -12,26 +12,47 @@
 import os, re
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.enum.text import WD_BREAK
+from docx.enum.text import WD_BREAK, WD_COLOR_INDEX
 from docx.shared import Pt, RGBColor
+
+import lease_marks as marks
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BDIR = ROOT + '/burton-inn'
 INK = RGBColor(0x1E, 0x31, 0x28)   # match the PDF's deep evergreen headings
 
 
+def add_marked(paragraph, text):
+    """Add text as runs, highlighting the spans lease_marks.py marked."""
+    colour, runs = None, []
+    for part in re.split(f'([{marks.NUM}{marks.BLANK}{marks.END}])', text):
+        if part == marks.NUM:
+            colour = WD_COLOR_INDEX.YELLOW
+        elif part == marks.BLANK:
+            colour = WD_COLOR_INDEX.TURQUOISE
+        elif part == marks.END:
+            colour = None
+        elif part:
+            run = paragraph.add_run(part)
+            if colour is not None:
+                run.font.highlight_color = colour
+            runs.append(run)
+    return runs
+
+
 def add_runs(paragraph, text):
     """Render inline **bold** and *italic* markdown into Word runs."""
     for i, chunk in enumerate(re.split(r'\*\*(.+?)\*\*', text)):
         if i % 2 == 1:
-            paragraph.add_run(chunk).bold = True
+            for run in add_marked(paragraph, chunk):
+                run.bold = True
         else:
             for j, sub in enumerate(re.split(r'(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)', chunk)):
                 if not sub:
                     continue
-                run = paragraph.add_run(sub)
-                if j % 2 == 1:
-                    run.italic = True
+                for run in add_marked(paragraph, sub):
+                    if j % 2 == 1:
+                        run.italic = True
 
 
 def emit(doc, md, first):
@@ -90,7 +111,7 @@ if __name__ == '__main__':
 
     doc = Document()
     style_document(doc)
-    emit(doc, md, first=True)
+    emit(doc, marks.mark_all(md), first=True)
 
     out = BDIR + '/lease.docx'
     doc.save(out)

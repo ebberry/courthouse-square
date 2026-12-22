@@ -89,6 +89,8 @@ for Courthouse Square leases.
 - `python3 tools/build_burton_lease.py` → `lease.pdf`. The footer version comes from the
   `**Draft v1.1 — …**` line.
 - `python3 tools/build_burton_docx.py` → `lease.docx` for redlining.
+- Both highlight numbers to review (yellow) and blanks to fill in (blue). The rules are in
+  `tools/lease_marks.py`; `lease.md` itself has no highlight markup.
 
 ## Open before signing
 
