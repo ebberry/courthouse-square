@@ -1,49 +1,53 @@
 # The Burton Inn Lease
 
 **Whole-building lease between The Burton Landing LLC and eBerry LLC**
-**Draft v1.0 — December 21, 2026 — standalone lease for the Burton Inn; replaces the three-section Two-Tier draft v0.16**
+**Draft v1.1 — December 22, 2026 — standalone lease for the Burton Inn; replaces the three-section Two-Tier draft v0.16**
 
 > *This is a complete lease for one tenant renting the whole building directly from its owner. It keeps the Two-Tier rent structure and the owner's standard protections, and leaves out the multi-tenant provisions that do not apply here. Bracketed items are to be agreed before signing.*
 
 **THE DEAL IN BRIEF** *(a summary only; the Sections below control)*
 
 - **What is leased:** the whole Burton Inn building and grounds, to a single tenant.
-- **How long:** five years, through December 31, 2031, with Tenant's option to renew for five more years.
+- **How long:** five years, through December 31, 2031, with Tenant's option to renew for five more years. Tenant may leave at the end of 2029.
 - **Tier One (building costs):** Tenant pays the property taxes, building insurance, and routine upkeep at actual cost (about $21,300 a year), and all utilities.
 - **Tier Two (rent to Landlord):** ten percent (10%) of gross revenue, with a minimum of $1,650 a month from January 1, 2028.
 - **Landlord's oversight:** monthly revenue reports, a certified annual statement, the right to inspect the books, and operating standards.
 - **Path to purchase:** after Lease Year 3 the parties set a price by an agreed method, and Tenant says whether the business will support a purchase.
-- **Disputes:** talk first, then mediation, then binding arbitration in King County.
+- **Disputes:** talk first, then mediation. After that, an independent accountant decides questions about the books, and an arbitrator decides everything else.
 
 ---
 
 ## 1 · Parties and Property
 
-**1.1 Landlord.** The Burton Landing LLC, a Washington limited liability company, 24007 Vashon Highway SW, Vashon, Washington 98070.
+**1.1 Landlord.** The Burton Landing LLC, a Washington limited liability company, [Landlord's mailing address for notices].
 
 **1.2 Tenant.** eBerry LLC, a Washington limited liability company, 9405 SW Gorsuch Road, Vashon, Washington 98070.
 
 **1.3 Premises.** The Burton Inn, 24007 Vashon Highway SW, Vashon (Burton), Washington 98070: the entire building, with the land, parking, and grounds, legally described in Exhibit A. Tenant is the only tenant and controls the parking and grounds.
 
-**1.4 Words used.** "Lease Start Date" is the date both parties have signed. "Lease Year 1" runs from the Lease Start Date through December 31, 2027; each later Lease Year is a calendar year. "Rent" means Tier One, Tier Two, and every other amount Tenant owes Landlord under this Lease. "Side Agreement" means the agreement between the parties dated [__________], 2026, about the $70,000 advance.
+**1.4 Words used.** "Term" means the term in Section 2.1 and, if Tenant renews, the Renewal Term. "Event of Default" is defined in Section 11.1. "Lease Start Date" is the date both parties have signed. "Lease Year 1" runs from the Lease Start Date through December 31, 2027; each later Lease Year is a calendar year. "Rent" means Tier One, Tier Two, and every other amount Tenant owes Landlord under this Lease. "Side Agreement" means the agreement between the parties dated [__________], 2026, about the $70,000 advance.
+
+**1.5 Adjusted for inflation.** An amount "adjusted for inflation" between two dates changes by the percentage change in the Consumer Price Index for All Urban Consumers (CPI-U), All Items, Seattle-Tacoma-Bellevue, published by the U.S. Bureau of Labor Statistics, using the latest index published before each date. The change is measured year by year. No year's change is less than zero or more than five percent (5%), and a partial year's limit is prorated. If the index is discontinued, the parties use its closest published replacement.
 
 ## 2 · Term and Renewal
 
 **2.1 Term.** From the Lease Start Date through December 31, 2031. Landlord delivers possession on the Lease Start Date.
 
-**2.2 Renewal.** Tenant may renew once, for January 1, 2032 through December 31, 2036 (the "Renewal Term"), by written notice to Landlord by December 31, 2030, if Tenant is not in default when it gives notice or when the Renewal Term begins. The Renewal Term is on the terms of this Lease, except Tier Two.
+**2.2 Renewal.** Tenant may renew once, for January 1, 2032 through December 31, 2036 (the "Renewal Term"), by written notice to Landlord by December 31, 2030, if no Event of Default exists when Tenant gives notice or when the Renewal Term begins. The Renewal Term is on the terms of this Lease, except Tier Two.
 
 **2.3 Renewal rent.** After Tenant's notice, the parties will negotiate in good faith the Tier Two percentage and minimum for the Renewal Term, in light of the business's record and rents for comparable properties. If they have not agreed by June 30, 2031, the percentage stays at ten percent (10%) and the minimum is adjusted for inflation from January 1, 2028 to January 1, 2032.
 
-**2.4 Renewal and purchase are separate.** The Renewal Term does not extend the Option in Section 13, which runs on its own dates.
+**2.4 Renewal and purchase are separate.** The Renewal Term does not extend the Option in Section 13.1, which runs on its own dates.
 
-**2.5 Holding over.** If Tenant stays after the Lease ends without Landlord's written consent, Tenant is a tenant at sufferance. Tier Two is 150% of the monthly rate for the first thirty (30) days and 200% after that, the monthly rate being the greater of the monthly minimum or one-twelfth of the Tier Two paid for the prior twelve (12) months. Tier One continues unchanged.
+**2.5 Holding over.** Except as stated in Section 13.6, if Tenant stays after the Lease ends without Landlord's written consent, Tenant is a tenant at sufferance. Tier Two is 150% of the monthly rate for the first thirty (30) days and 200% after that, the monthly rate being the greater of the monthly minimum or one-twelfth of the Tier Two paid for the prior twelve (12) months. Tier One continues unchanged.
+
+**2.6 Early exit.** Tenant may end this Lease on December 31, 2029, without a fee, by written notice to Landlord by June 30, 2029, if no Event of Default exists when it gives notice. Tenant pays all Rent through December 31, 2029, including the year-end amount under Section 3.4, and returns the Premises under Section 6.7. Tenant's fit-out stays with the building. The Option and the right to match end on that date, and any unrepaid part of the advance is handled as the Side Agreement provides.
 
 ## 3 · Rent
 
 **3.1 Two tiers.** Tier One covers the cost of owning the building. Tier Two is Landlord's return. There is no security deposit, management fee, escrow account, or reserve.
 
-**3.2 Tier One (building costs).** From the first day of the month after the Lease Start Date, Tenant pays at actual cost, without markup: (a) property taxes and assessments on the Premises for periods within the Term; (b) Landlord's building insurance premiums (special-form property coverage at replacement cost, plus liability coverage for Landlord's ownership); and (c) routine maintenance and upkeep, which Tenant performs or contracts for directly under Section 6. Landlord sends each tax and insurance bill when received. Tenant pays taxes at least thirty (30) days before they are delinquent and insurance within thirty (30) days after invoice. The current estimate is about $21,300 a year (Exhibit C).
+**3.2 Tier One (building costs).** From the first day of the month after the Lease Start Date, Tenant pays at actual cost, without markup: (a) property taxes and assessments on the Premises for periods within the Term; (b) the premiums for Landlord's insurance under Section 7.6; and (c) routine maintenance and upkeep, which Tenant performs or contracts for directly under Section 6. Landlord sends each tax and insurance bill when received. Tenant pays taxes at least thirty (30) days before they are delinquent and insurance within thirty (30) days after invoice. The current estimate is about $21,300 a year (Exhibit C).
 
 **3.3 Tier Two (rent to Landlord).** For each Lease Year, Landlord receives the greater of the minimum or ten percent (10%) of Gross Revenue.
 
@@ -54,7 +58,7 @@
 
 **3.4 When Tier Two is paid.** By the last day of the month after each calendar quarter (April 30, July 31, October 31, and January 31), Tenant pays ten percent (10%) of Gross Revenue for the Lease Year to date, less all Tier Two already paid for that Lease Year. By March 31 after each Lease Year, Tenant delivers the annual statement under Section 4.3 with payment of any shortfall. Any overpayment is credited against the next Rent due, or refunded within thirty (30) days after the Lease ends. A partial final year's minimum is prorated by days.
 
-**3.5 Gross Revenue.** "Gross Revenue" means all revenue from business conducted at or from the Premises, whether received in cash, by card, electronically, or through booking platforms, ticketing services, or other intermediaries (without deducting their fees), including lodging, food and beverage, tickets, pop-up and takeaway sales, commissary and kitchen rental, venue and private-event fees, and merchandise. It is measured from receipts, with no expense deductions. It does not include: sales, lodging, liquor, and similar taxes collected and paid to the government; refunds, credits, and voided transactions; tips paid over to employees; insurance or condemnation proceeds; deposits until applied or forfeited; or proceeds from selling used furniture, fixtures, or equipment.
+**3.5 Gross Revenue.** "Gross Revenue" means all revenue from business conducted at or from the Premises, whether received in cash, by card, electronically, or through booking platforms, ticketing services, or other intermediaries (without deducting their fees), including lodging, food and beverage, tickets, pop-up and takeaway sales, commissary and kitchen rental, venue and private-event fees, and merchandise. It is measured from receipts, with no expense deductions. Sales to the public at the Premises by visiting chefs, pop-up vendors, and anyone else Tenant allows to sell there count in full, and any fee or share Tenant receives from those same sales is not counted a second time. For commissary-kitchen users who sell elsewhere, only what they pay Tenant counts. Gross Revenue does not include: fees a booking platform charges guests on top of Tenant's rate and does not pay to Tenant; sales, lodging, liquor, and similar taxes collected and paid to the government; refunds, credits, and voided transactions; tips paid over to employees; insurance or condemnation proceeds; deposits until applied or forfeited; or proceeds from selling used furniture, fixtures, or equipment.
 
 **3.6 How Rent is paid.** By ACH to the account Landlord designates, or by check, without demand, deduction, or setoff except as this Lease allows.
 
@@ -64,13 +68,13 @@
 
 ## 4 · Books, Reports, and Landlord's Inspection
 
-**4.1 Books.** Tenant keeps complete and accurate books for the business at the Premises, on a consistent accounting basis. Every sale is recorded through Tenant's point-of-sale or booking system, and the business's receipts are deposited in bank accounts used for the business. Tenant keeps these records for four (4) years.
+**4.1 Books.** Tenant keeps complete and accurate books for the business at the Premises, on a consistent accounting basis. Every sale is recorded through Tenant's point-of-sale or booking system, or, for a visiting vendor's own sales, in a written report Tenant obtains from the vendor, and the business's receipts are deposited in bank accounts used for the business. Tenant keeps these records for four (4) years.
 
 **4.2 Monthly report.** Within twenty (20) days after each month, Tenant sends Landlord that month's Gross Revenue by line of business. A point-of-sale report is sufficient.
 
 **4.3 Annual statement.** By March 31 after each Lease Year, Tenant sends Landlord a Gross Revenue statement for the year, certified by an officer or manager of Tenant, and the business's profit and loss statement for the year.
 
-**4.4 Inspection.** Up to twice per Lease Year, on ten (10) business days' notice and during business hours, Landlord or its accountant may inspect and copy Tenant's records of Gross Revenue for the current Lease Year and the two (2) prior Lease Years: point-of-sale and booking-platform reports, bank deposit records, and sales, lodging, and liquor tax returns. Tenant will also show, on request, proof that the taxes, insurance, and licenses in Section 5.4 are current. Inspection may be in person or by electronic copies.
+**4.4 Inspection.** Up to twice per Lease Year, on ten (10) business days' notice and during business hours, Landlord or its accountant may inspect and copy Tenant's records of Gross Revenue for the current Lease Year and the two (2) prior Lease Years: point-of-sale and booking-platform reports, visiting vendors' sales reports, bank deposit records, and sales, lodging, and liquor tax returns. Tenant will also show, on request, proof that the taxes, insurance, and licenses in Section 5.4 are current. Inspection may be in person or by electronic copies.
 
 **4.5 Shortfall.** Tenant pays any shortfall found, with interest at the Section 3.7 rate, within thirty (30) days. If Gross Revenue was understated by more than five percent (5%) for a Lease Year, Tenant also pays Landlord's reasonable inspection cost.
 
@@ -94,7 +98,7 @@
 
 **5.8 Tenant's judgment.** Tenant decides the menu, prices, hours, staffing, and marketing. No minimum revenue is required; if revenue falls, Tier Two falls with it, down to the minimum. Disappointing results are not by themselves a failure to meet these standards.
 
-**5.9 If Landlord has a concern.** If Landlord believes in good faith that Tenant is not meeting Sections 5.3 through 5.6 to Landlord's detriment, Landlord gives Tenant written notice describing the concern. Tenant responds in writing within fifteen (15) days, and the parties meet within thirty (30) days after the notice. Tenant then has sixty (60) days to correct a failure, or longer if it has started and is diligently pursuing the correction. If the parties disagree about whether there is a failure or whether it has been corrected, either may take the matter to Section 12. The arbitrator may order Tenant to comply, award Landlord its actual loss, and, if Tenant does not correct a material failure within the time the arbitrator sets, declare an Event of Default.
+**5.9 If Landlord has a concern.** If Landlord believes in good faith that Tenant is not meeting Sections 5.3 through 5.6 to Landlord's detriment, Landlord gives Tenant written notice describing the concern. Tenant responds in writing within fifteen (15) days, and the parties meet within thirty (30) days after the notice. Tenant then has sixty (60) days to correct a failure, or longer if it has started and is diligently pursuing the correction. If the parties disagree about whether there is a failure or whether it has been corrected, either may take the matter to Section 12. The arbitrator may order Tenant to comply, award Landlord its actual loss, and, if Tenant does not correct a material failure within the time the arbitrator sets, declare an Event of Default. The urgent problems listed in Section 11.1(b) do not go through this Section.
 
 **5.10 Guests, events, and neighbors.** The ordinary sounds and cooking odors of a lawfully operated inn, restaurant, bar, and event venue are permitted, subject to Section 14.4. Tenant may allow guests' pets under a written house policy. Tenant may keep and refresh the existing Burton Inn signage and install new exterior signs with the required permits.
 
@@ -104,17 +108,19 @@
 
 **6.1 As-is.** Tenant has inspected the Premises and accepts them in their condition on the Lease Start Date, except for Landlord's Work in Exhibit B. Landlord has made no promises about the Premises other than those in this Lease.
 
-**6.2 Tenant's upkeep.** Tenant maintains the entire Premises (interior, exterior, grounds, parking, and building systems) in clean, safe, working condition, including routine HVAC servicing by a licensed contractor.
+**6.2 Tenant's upkeep.** Tenant maintains and repairs the entire Premises (interior, exterior, grounds, parking, and building systems) in clean, safe, working condition, including routine HVAC servicing by a licensed contractor, except for Landlord's responsibilities in Section 6.3.
 
-**6.3 Landlord's responsibilities.** At Landlord's own cost, not passed through to Tenant: (a) Landlord maintains and repairs the roof, foundation, and structure; (b) Landlord performs Landlord's Work in Exhibit B; and (c) Landlord replaces the fire suppression system and the HVAC when needed, unless the replacement is caused by Tenant's misuse. Septic costs are as stated in Section 14.1.
+**6.3 Landlord's responsibilities.** At Landlord's own cost, not passed through to Tenant: (a) Landlord maintains and repairs the roof, foundation, and structure; (b) Landlord performs Landlord's Work in Exhibit B; (c) Landlord replaces the fire suppression system and the HVAC when needed; and (d) Landlord pays the full cost of replacing any other building system or component, such as the electrical service, main plumbing, siding, or windows, when it needs replacement and the replacement costs more than $5,000. Paragraphs (c) and (d) do not apply to a replacement caused by Tenant's misuse or failure to do routine upkeep, or to work that is part of Tenant's fit-out. Septic costs are as stated in Section 14.1.
 
 **6.4 Tenant's fit-out.** Tenant will fund and perform a fit-out of about $98,000: flooring; interior paint and exterior touch-up; a commercial kitchen retrofit with all required permits; and guest-room, bar, and dining furnishings. Phase 1 is the guest rooms, related public areas, and life-safety items; Phase 2 (about three months later) is the kitchen, bar, and event spaces. Landlord approves this work. The amounts are estimates; the obligation is to complete the work lien-free, not to spend a particular amount.
 
-**6.5 Later alterations.** Other alterations need Landlord's written consent, not to be unreasonably withheld. Consent is not needed for non-structural alterations costing less than $10,000.
+**6.5 Later alterations.** Tenant will not make other alterations without Landlord's prior written consent, which Landlord will not unreasonably withhold, condition, or delay for non-structural alterations costing less than $10,000.
 
-**6.6 Liens.** Tenant pays promptly for all labor and materials, gives Landlord ten (10) days' notice before starting work for which a lien could be filed, and discharges or bonds any lien within fifteen (15) days after it is filed.
+**6.6 Liens.** Tenant pays promptly for all labor and materials, gives Landlord ten (10) days' notice before starting work for which a lien could be filed, and discharges or bonds any lien arising from Tenant's work or business within ten (10) days after Landlord's written notice.
 
 **6.7 At the end of the Lease.** Tenant returns the Premises broom-clean and in good condition, normal wear and insured casualty excepted. Work attached to the building stays with the building. Tenant removes its trade fixtures, equipment, inventory, and personal property and repairs any damage from removal; anything left is treated as abandoned. The parties walk through together, and Tenant returns all keys.
+
+**6.8 If Landlord does not make a repair.** If Landlord has not started a repair or replacement it owes within thirty (30) days after Tenant's written notice, or does not then finish it diligently, Tenant may do the work and deduct its reasonable, documented cost from Tier Two as it comes due. In an emergency that threatens people, the building, or Tenant's ability to operate, Tenant may act at once after giving Landlord whatever notice is practical. A good-faith deduction under this Section is not a failure to pay Rent. If Landlord disagrees, the matter goes to Section 12.
 
 ## 7 · Utilities, Insurance, and Indemnity
 
@@ -128,6 +134,8 @@
 
 **7.5 Waiver of immunity.** LANDLORD AND TENANT EACH WAIVE, AS TO THE OTHER ONLY, ANY IMMUNITY UNDER THE WASHINGTON INDUSTRIAL INSURANCE ACT, TITLE 51 RCW, TO THE EXTENT NEEDED TO GIVE EFFECT TO THE INDEMNITIES IN THIS LEASE. THIS WAIVER WAS SPECIFICALLY AND MUTUALLY NEGOTIATED.
 
+**7.6 Landlord's insurance.** Landlord keeps in force throughout the Term special-form property insurance on the building at full replacement cost, including improvements attached to the building and Tenant's attached fit-out, and liability insurance for its ownership. Landlord gives Tenant proof of coverage each year. If this Lease continues after a loss, Landlord uses the property insurance proceeds to repair and rebuild the Premises, including the attached fit-out.
+
 ## 8 · Zoning, Permits, and Opening
 
 **8.1 Cooperation.** Landlord will reasonably cooperate, at no material cost to Landlord, with Tenant's zoning, permit, and license applications, including signing owner consents.
@@ -140,7 +148,7 @@
 
 ## 9 · Casualty and Condemnation
 
-**9.1 Casualty.** If the Premises are damaged by fire or other casualty, Landlord will promptly estimate the repair time. If the damage can be repaired within one hundred eighty (180) days, Landlord repairs the building, and the Tier Two minimum abates in proportion to the part of the Premises Tenant cannot use; ten percent (10%) continues to apply to whatever Gross Revenue is earned. If it cannot be repaired within that time, either party may end this Lease. Landlord has no duty to repair Tenant's property. Tier One continues at actual cost.
+**9.1 Casualty.** If the Premises are damaged by fire or other casualty, Landlord will promptly estimate the repair time. If the damage can be repaired within one hundred eighty (180) days, Landlord repairs the building as stated in Section 7.6, and the Tier Two minimum abates in proportion to the part of the Premises Tenant cannot use; ten percent (10%) continues to apply to whatever Gross Revenue is earned. If it cannot be repaired within that time, either party may end this Lease. Landlord has no duty to repair Tenant's property other than the attached fit-out covered by Section 7.6. Tier One continues at actual cost.
 
 **9.2 Condemnation.** If more than twenty-five percent (25%) of the building is taken, or a taking of parking or access materially impairs Tenant's ability to operate, this Lease ends on the date of the taking. For a lesser taking, the Tier Two minimum abates in proportion. Landlord receives the award; Tenant may make a separate claim for its moving expenses, trade fixtures, and unamortized fit-out, if that does not reduce Landlord's award.
 
@@ -152,7 +160,7 @@
 
 **10.3 Landlord's entry.** Landlord may enter on twenty-four (24) hours' notice to inspect, repair, or show the Premises, and without notice in an emergency. Landlord will coordinate entry with Tenant's manager and will not enter an occupied guest room except in an emergency.
 
-**10.4 Lenders.** This Lease is subordinate to any mortgage on the Premises if the lender signs a commercially reasonable non-disturbance agreement recognizing this Lease, including the rent structure and the Option, so long as no Event of Default exists. Tenant will recognize a successor owner as Landlord.
+**10.4 Lenders.** Landlord states that no mortgage or deed of trust encumbers the Premises on the Lease Start Date. This Lease is subordinate to a later mortgage on the Premises only if the lender signs a commercially reasonable non-disturbance agreement recognizing this Lease, including the rent structure and the Option, so long as no Event of Default exists. Tenant will recognize a successor owner as Landlord.
 
 **10.5 Estoppel certificates.** Within ten (10) business days after Landlord's request, Tenant will sign a certificate stating, to the extent true, that this Lease is in effect and unmodified, the dates and amounts of Rent paid, and whether either party is in default.
 
@@ -160,11 +168,17 @@
 
 ## 11 · Default and Remedies
 
-**11.1 Tenant's default.** An "Event of Default" occurs if Tenant: (a) fails to pay Rent within five (5) days after written notice; (b) fails to perform any other obligation within fifteen (15) days after written notice, or, if the failure cannot reasonably be cured in that time, fails to start within that time and diligently complete the cure; (c) abandons the Premises; or (d) becomes insolvent or the subject of a bankruptcy or receivership. A concern under Section 5.9 follows that Section first.
+**11.1 Tenant's default.** An "Event of Default" occurs if Tenant:
+
+- **(a)** fails to pay Rent within five (5) days after written notice;
+- **(b)** within ten (10) days after written notice, fails to restore insurance this Lease requires that has lapsed, to discharge or bond a lien on the Premises arising from Tenant's work, taxes, or business, or to have a suspended license it needs to operate reinstated;
+- **(c)** fails to perform any other obligation within fifteen (15) days after written notice, or, if the failure cannot reasonably be cured in that time, fails to start within that time and diligently complete the cure (a concern under Section 5.9 follows that Section first);
+- **(d)** abandons the Premises; or
+- **(e)** becomes insolvent or the subject of a bankruptcy or receivership.
 
 **11.2 Landlord's remedies.** On an Event of Default, Landlord may end Tenant's right to possession by written notice and use any remedy the law allows, by lawful process. Tenant remains liable for Rent for the rest of the Term, less the net proceeds of reletting after Landlord's reasonable reletting costs. For future periods, Tier Two is taken as the average annual Tier Two paid for the thirty-six (36) months before the default (or the actual period, if shorter), but not less than the minimum. Landlord will make reasonable efforts to relet. Tenant waives any right to redeem the Premises after its right to possession ends.
 
-**11.3 Landlord's default.** Landlord is in default if it fails to perform an obligation within thirty (30) days after written notice, or, if the failure cannot reasonably be cured in that time, fails to start within that time and diligently complete the cure. Tenant's remedy is its actual damages, not consequential or punitive damages.
+**11.3 Landlord's default.** Landlord is in default if it fails to perform an obligation within thirty (30) days after written notice, or, if the failure cannot reasonably be cured in that time, fails to start within that time and diligently complete the cure. Tenant's remedies are its actual damages, not consequential or punitive damages; its rights under Sections 6.8 and 12.6; and, after it exercises the Option, its rights under Section 13.7.
 
 **11.4 Limit of Landlord's liability.** Landlord's liability under this Lease is limited to its interest in the Premises. No member or manager of Landlord is personally liable. Neither party is liable to the other for consequential or punitive damages.
 
@@ -172,50 +186,62 @@
 
 **12.1 Talk first.** A party with a dispute under this Lease gives the other written notice. The principals of Landlord and Tenant meet within fifteen (15) days to try to resolve it.
 
-**12.2 Mediation.** If the dispute is not resolved within thirty (30) days after the notice, either party may require mediation in King County with a mediator the parties agree on, to be held within forty-five (45) days. The parties share the mediator's fee equally.
+**12.2 Mediation.** If the dispute is not resolved within thirty (30) days after the notice, the parties will mediate in King County before going further. Mediation is held within forty-five (45) days after either party asks for it. If the parties cannot agree on a mediator, JAMS in Seattle names one. The parties share the mediator's fee equally. If a party does not take part, the other may go to the next step.
 
-**12.3 Arbitration.** A dispute not resolved by mediation is decided by binding arbitration before one arbitrator in King County, under the Washington Uniform Arbitration Act (RCW 7.04A), administered by [JAMS, Seattle] under its streamlined rules. The arbitrator will have experience with commercial leases. The decision is final, and judgment on it may be entered in King County Superior Court.
+**12.3 Accountant for the books.** A dispute about the books, the amount of Gross Revenue, or the calculation of Tier Two that mediation does not resolve is decided by an independent certified public accountant with no ties to either party. If the parties do not agree on one within fifteen (15) days, JAMS names one. The accountant may review the records in Section 4.4 and issues a written decision within forty-five (45) days. The decision is final, and the parties share the fee equally, except as Section 4.5 provides. A question about what this Lease means, rather than about the numbers, goes to arbitration.
 
-**12.4 What is covered.** Arbitration covers every dispute under this Lease, including disputes about the books and records, Gross Revenue, Rent, the operating standards in Section 5, and the Purchase Price under Section 13, except as stated in Section 12.5.
+**12.4 Arbitration.** Any other dispute that mediation does not resolve is decided by binding arbitration before one arbitrator in King County, under the Washington Uniform Arbitration Act (RCW 7.04A), administered by JAMS in Seattle under its streamlined rules. The arbitrator will have experience with commercial leases. The decision is final, and judgment on it may be entered in King County Superior Court.
 
-**12.5 Courts.** Landlord may bring an unlawful detainer action in King County Superior Court to recover possession for nonpayment of Rent that Tenant does not dispute in good faith, or after an arbitrator has declared an Event of Default. Either party may ask a court for an order to prevent immediate and irreparable harm while arbitration is pending.
+**12.5 What is covered.** Arbitration covers every dispute under this Lease, including disputes about Rent, repairs, the operating standards in Section 5, and the Purchase Price under Section 13, except as stated in Sections 12.3 and 12.6.
 
-**12.6 Keep performing.** While a dispute is pending, both parties keep performing this Lease, and Tenant keeps paying all Rent that is not in dispute.
+**12.6 Courts.** Landlord may bring an unlawful detainer action in King County Superior Court to recover possession for nonpayment of Rent that Tenant does not dispute in good faith, or after an arbitrator has declared an Event of Default. Either party may ask a court for an order to prevent immediate and irreparable harm while arbitration is pending.
 
-**12.7 Costs and law.** The arbitrator's fees are shared equally unless the arbitrator decides otherwise. The prevailing party recovers its reasonable attorney fees. Washington law governs, and venue for any court matter is King County.
+**12.7 Keep performing.** While a dispute is pending, both parties keep performing this Lease, and Tenant keeps paying all Rent that is not in dispute.
 
-**12.8 Jury waiver.** TO THE EXTENT THE LAW ALLOWS, LANDLORD AND TENANT WAIVE TRIAL BY JURY IN ANY COURT ACTION BETWEEN THEM ARISING OUT OF THIS LEASE, INCLUDING AN UNLAWFUL DETAINER ACTION.
+**12.8 Costs and law.** The arbitrator's fees are shared equally unless the arbitrator decides otherwise. The prevailing party recovers its reasonable attorney fees. Washington law governs, and venue for any court matter is King County.
+
+**12.9 Jury waiver.** TO THE EXTENT THE LAW ALLOWS, LANDLORD AND TENANT WAIVE TRIAL BY JURY IN ANY COURT ACTION BETWEEN THEM ARISING OUT OF THIS LEASE, INCLUDING AN UNLAWFUL DETAINER ACTION.
 
 ## 13 · Path to Purchase
 
 **13.1 The Option.** Landlord grants Tenant the option to buy the property (the land, the building, and Landlord's fixtures and improvements) on the terms of this Section (the "Option").
 
-**13.2 Today's value.** Before or promptly after the Lease Start Date, an independent appraiser accepted by both parties [name; cost shared equally] will appraise the property in its condition on the Lease Start Date, before Tenant's fit-out (the "Baseline Value").
+**13.2 Today's value.** Within thirty (30) days after the Lease Start Date, the parties choose an independent, state-certified general real estate appraiser and share the fee equally. If they do not agree in that time, JAMS names one. The appraiser states in writing: (a) the market value of the property in its condition on the Lease Start Date, before Tenant's fit-out (the "Baseline Value"); (b) the market capitalization rate for rent paid on comparable property where the tenant pays taxes, insurance, and upkeep (the "Value Rate"); and (c) the market value of the Yellow House parcel on the same date.
 
 **13.3 Value review.** By April 30, 2030, after Tenant delivers its annual statement for Lease Year 3, the parties will meet to review the three-year record and set the Purchase Price as follows:
 
-- **(a) Adjusted Baseline.** The Baseline Value, adjusted for inflation from the Lease Start Date to December 31, 2029 [by the Consumer Price Index for the Seattle area].
-- **(b) Rent-Based Value.** The average annual Tier Two paid for Lease Years 2 and 3, divided by [____] percent.
-- **(c) Purchase Price.** The Adjusted Baseline, plus one-half of any amount by which the Rent-Based Value exceeds the Adjusted Baseline. The amount added will not exceed [ten percent (10%)] of the Adjusted Baseline.
+- **(a) Adjusted Baseline.** The Baseline Value, adjusted for inflation from the Lease Start Date to December 31, 2029.
+- **(b) Rent-Based Value.** The average annual Tier Two paid for Lease Years 2 and 3, divided by the Value Rate.
+- **(c) Purchase Price.** The Adjusted Baseline, plus one-half of any amount by which the Rent-Based Value exceeds the Adjusted Baseline. The amount added will not exceed ten percent (10%) of the Adjusted Baseline.
 - **(d) Tenant's fit-out.** No amount is added for Tenant's improvements or alterations.
+- **(e) Until closing.** The Purchase Price is then adjusted for inflation from December 31, 2029 to the closing date. It does not otherwise change.
+- **(f) Seller financing.** At the value review the parties will discuss in good faith whether Landlord might finance part of the price. Neither is bound to agree.
 
-**13.4 Yellow House.** If Landlord owns the neighboring Yellow House parcel when Tenant exercises the Option, Tenant may elect to buy it together with the property. Its price is its appraised value on the Lease Start Date, set by the same appraiser and adjusted for inflation as in Section 13.3(a). No Rent-Based Value applies to it.
+**13.4 Yellow House.** If Landlord owns the neighboring Yellow House parcel when Tenant exercises the Option, Tenant may elect to buy it together with the property. Its price is the value stated under Section 13.2(c), adjusted for inflation from the Lease Start Date to the closing date. No Rent-Based Value applies to it.
 
 **13.5 Purchase plan.** The Option is Tenant's right, not an obligation.
 
-- **(a) First checkpoint.** By [September 30, 2030], Tenant gives Landlord one of the following in writing: (i) a purchase plan stating what it intends to buy (the inn alone, or the inn and the Yellow House), how it expects to finance the purchase, and its target closing date; (ii) notice that it defers its decision; or (iii) notice that the business will not support a purchase.
-- **(b) Second checkpoint.** If Tenant defers, then by [March 31, 2031] Tenant gives Landlord either a purchase plan or notice that the business will not support a purchase.
-- **(c) If Tenant declines.** If Tenant gives notice that the business will not support a purchase, or misses a checkpoint and does not cure within thirty (30) days after Landlord's reminder, the Option ends. The Lease continues, and Tenant keeps the right to match in Section 13.8.
+- **(a) First checkpoint.** By September 30, 2030, Tenant gives Landlord one of the following in writing: (i) a purchase plan stating what it intends to buy (the inn alone, or the inn and the Yellow House), how it expects to finance the purchase, and its target closing date; (ii) notice that it defers its decision; or (iii) notice that the business will not support a purchase.
+- **(b) Second checkpoint.** If Tenant defers, then by March 31, 2031 Tenant gives Landlord either a purchase plan or notice that the business will not support a purchase.
+- **(c) If Tenant declines.** If Tenant gives notice that the business will not support a purchase, or misses a checkpoint and does not cure within thirty (30) days after Landlord's reminder, the Option ends. The Lease continues, and Tenant keeps the right to match in Section 13.9.
 
-**13.6 Exercise and closing.** Tenant may exercise the Option by written notice to Landlord at any time after the Purchase Price is set and on or before [June 30, 2031], as long as no Event of Default exists. Closing takes place by December 31, 2031. [If Tenant has exercised the Option and closing is delayed for reasons other than Tenant's default, closing may take place up to June 30, 2032, with the inflation adjustment in Section 13.3(a) continuing to the closing date.] Otherwise the Purchase Price does not change after it is set. [Earnest money, title, closing costs, and any seller financing: to be agreed.]
+**13.6 Exercise and closing.** Tenant may exercise the Option by written notice to Landlord at any time after the Purchase Price is set and on or before June 30, 2031, as long as no Event of Default exists. Closing takes place by December 31, 2031. If closing is delayed for reasons other than Tenant's default, it may take place up to June 30, 2032. Once Tenant has exercised the Option, this Lease continues until closing or June 30, 2032, whichever is first, unless the delay is caused by Tenant's default. During that time the terms and Rent stay the same (or, if Tenant has renewed, the Renewal Term's Rent applies), and Section 2.5 does not apply.
 
-**13.7 Protecting the Option.** The Option binds Landlord's successors and any buyer of the property. Any right of first refusal Landlord grants to an owner of the Yellow House must exclude a sale to Tenant under this Option. Either party may record a memorandum of this Lease and the Option, omitting the financial terms, at its own cost.
+**13.7 Closing terms.**
 
-**13.8 Right to match.** If the Option ends without a purchase, then for the rest of the Term, including the Renewal Term, Landlord will not sell the property without first giving Tenant written notice of the price and terms of any offer Landlord is prepared to accept. Tenant has thirty (30) days to agree in writing to buy on the same price and terms. If Tenant does not, Landlord may complete that sale within one hundred eighty (180) days, subject to this Lease. This Section does not apply to a transfer to Landlord's family members or to an entity they own, which takes subject to this Lease and this Section.
+- **(a) Earnest money.** Within ten (10) days after exercising the Option, Tenant deposits one percent (1%) of the Purchase Price with a title and escrow company in King County. It is applied to the price.
+- **(b) Title.** Landlord conveys by statutory warranty deed, free of mortgages, liens, and other money claims except those Tenant caused, and subject to recorded easements and restrictions that do not materially interfere with the permitted use.
+- **(c) Costs.** Landlord pays the real estate excise tax and the premium for a standard owner's title policy. The parties split the escrow fee. Each pays its own attorney. Taxes and Rent are prorated to the closing date.
+- **(d) Condition.** Tenant buys the property as-is, without ending Landlord's obligations under this Lease that came due before closing.
+- **(e) If a party does not close.** If Tenant fails to close without a legal excuse, Landlord keeps the earnest money as its only remedy for that failure, and the Option ends. If Landlord fails to close, Tenant may require Landlord to complete the sale.
+
+**13.8 Protecting the Option.** The Option binds Landlord's successors and any buyer of the property. Any right of first refusal Landlord grants to an owner of the Yellow House must exclude a sale to Tenant under this Option. Either party may record a memorandum of this Lease and the Option, omitting the financial terms, at its own cost.
+
+**13.9 Right to match.** If the Option ends without a purchase, then for the rest of the Term, including the Renewal Term, Landlord will not sell the property without first giving Tenant written notice of the price and terms of any offer Landlord is prepared to accept. Tenant has thirty (30) days to agree in writing to buy on the same price and terms. If Tenant does not, Landlord may complete that sale within one hundred eighty (180) days, subject to this Lease. This Section does not apply to a transfer to Landlord's family members or to an entity they own, which takes subject to this Lease and this Section.
 
 ## 14 · Shared Septic, Alley, and Yellow House
 
-**14.1 Shared septic.** The Premises share a septic system with the neighboring Yellow House property [describe location and any recorded easement or septic agreement]. Tenant may use the system as needed for the permitted use, within its permitted capacity. Routine pumping and maintenance costs are shared [___% Premises / ___% Yellow House], and Tenant pays the Premises' share as a Tier One cost. Repair and replacement of the system are Landlord's responsibility [, shared with the Yellow House owner as their agreement provides].
+**14.1 Shared septic.** The Premises share a septic system with the neighboring Yellow House property [describe location and any recorded easement or septic agreement]. Tenant may use the system as needed for the permitted use, within its permitted capacity. Routine pumping and maintenance costs are shared eighty percent (80%) to the Premises and twenty percent (20%) to the Yellow House. Tenant pays the Premises' share, and pays for its own grease-trap service. Repair and replacement of the system are Landlord's responsibility [, shared with the Yellow House owner as their agreement provides].
 
 **14.2 Right of first refusal between owners.** If the Yellow House is sold to someone other than Tenant, Landlord may enter into a mutual right of first refusal with its owner, because of the shared septic system. That agreement is between the property owners and is not part of this Lease.
 
@@ -237,7 +263,9 @@
 
 **15.6 Entire agreement.** This Lease, with its Exhibits, is the entire agreement and replaces all earlier drafts, proposals, and the July 2026 prospectus, except the Side Agreement, which remains in effect. If this Lease and the Side Agreement conflict about the $70,000 advance, the Side Agreement controls. Changes must be in writing and signed by both parties. Invalid provisions are severed. This Lease binds the parties' successors and permitted assigns.
 
-**15.7 Signing.** This Lease may be signed in counterparts. Because the Term exceeds two (2) years, the parties will sign before a notary.
+**15.7 Name and brands.** The name "The Burton Inn" belongs with the building, and Tenant may use it during the Term. If this Lease ends without a purchase, Tenant transfers to Landlord the booking listings for The Burton Inn, to the extent the platforms allow. Sylvan Kitchen and Tenant's other brands, and its recipes, guest lists, and social media accounts, are and remain Tenant's.
+
+**15.8 Signing.** This Lease may be signed in counterparts. Because the Term exceeds two (2) years, the parties will sign before a notary.
 
 ---
 
@@ -265,7 +293,7 @@ DATE: /ds2/
 
 **S 100 FT OF N 130 FT OF W 150 FT OF E 180 FT OF GOVT LOT 2 IN NE QTR STR 19-22-03**
 
-(That is: the south 100 feet of the north 130 feet of the west 150 feet of the east 180 feet of Government Lot 2 in the northeast quarter of Section 19, Township 22 North, Range 3 East, W.M., King County, Washington.) King County Tax Parcel No. [__________]. If the full legal description in Landlord's vesting deed differs, the vesting deed controls.
+(That is: the south 100 feet of the north 130 feet of the west 150 feet of the east 180 feet of Government Lot 2 in the northeast quarter of Section 19, Township 22 North, Range 3 East, W.M., King County, Washington.) King County Tax Parcel No. [__________]. [Before signing, attach the full legal description from Landlord's vesting deed, and the full legal description of the Yellow House parcel for Section 13.4.]
 
 ## Exhibit B: Landlord's Work
 
@@ -277,7 +305,7 @@ At Landlord's own cost, and not passed through to Tenant:
 
 ## Exhibit C: Tier One Budget
 
-Tenant's good-faith estimate of the Tier One costs it will pay at actual cost under Section 3.2. These are estimates, not caps; Tenant pays the actual bills. The full projected operating budget is the separate document "Exhibit D - Projected Operating Budget" given to Landlord.
+Tenant's good-faith estimate of the Tier One costs it will pay at actual cost under Section 3.2. These are estimates, not caps; Tenant pays the actual bills.
 
 - Property taxes and assessments: about $8,500 per year.
 - Landlord's building insurance: about $6,500 per year.

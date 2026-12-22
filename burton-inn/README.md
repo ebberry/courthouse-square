@@ -52,7 +52,7 @@ To change a number, change the model inputs and rebuild both.
 ## Structure (one standalone lease)
 
 `lease.md` is the whole lease: a single-tenant, whole-building lease directly between the owner and
-the tenant. Draft v1.0, December 21, 2026. It keeps the Two-Tier rent structure and the owner's
+the tenant. Draft v1.1, December 22, 2026. It keeps the Two-Tier rent structure and the owner's
 standard protections from the Two-Tier form (late charges, insurance limits, liens, casualty,
 default, holdover, lender and estoppel terms), and leaves out the multi-tenant parts that do not
 apply (CAM charges, proportionate share, escrow and reconciliation, relocation, recapture, security
@@ -77,22 +77,24 @@ for Courthouse Square leases.
   percentage is paid quarterly by Apr 30 / Jul 31 / Oct 31 / Jan 31, with a true-up by March 31.
 - **Term:** five years, signing through Dec 31, 2031. Lease Years are calendar years, except that
   Lease Year 1 runs from signing through Dec 31, 2027. Tenant may renew once for five years
-  (2032-2036) with Tier Two renegotiated; the renewal is separate from the purchase option.
+  (2032-2036) with Tier Two renegotiated; the renewal is separate from the purchase option. Tenant may
+  leave on Dec 31, 2029 with notice by June 30, 2029 (no fee).
 - **Option to Purchase (Section 13):** price = as-is appraisal at signing, adjusted for inflation at a
   spring-2030 value review, plus half of any excess of rent-based value, capped at 10% ("capped
-  share"). Tenant may include the Yellow House parcel. Rate, cap, and appraiser are still blank.
+  share"). Tenant may include the Yellow House parcel. The appraiser states the rent-to-value rate at
+  signing. The price then rises with inflation (Seattle CPI-U, 0-5% a year) until closing.
 
 ## Build
 
 - `python3 tools/build_burton_lease.py` → `lease.pdf`. The footer version comes from the
-  `**Draft v1.0 — …**` line.
+  `**Draft v1.1 — …**` line.
 - `python3 tools/build_burton_docx.py` → `lease.docx` for redlining.
 
 ## Open before signing
 
-- Side Agreement date (Section 1.4); King County tax parcel number (Exhibit A).
-- Section 14 details: septic split and agreement, alley description, Yellow House operating standards.
+- Landlord's mailing address (Section 1.1); Side Agreement date (Section 1.4) and a check of its terms;
+  King County tax parcel number and full legal descriptions, inn and Yellow House (Exhibit A).
+- Section 14 details: septic agreement, alley description, Yellow House operating standards.
 - Zoning: Mark Rowe (King County) feedback; the B&B-as-operator-residence path; the sunroom violation.
-- Section 13 blanks: appraiser, conversion rate, cap, inflation measure, checkpoint and exercise dates, closing terms.
-- Arbitration service (Section 12.3).
+- Title report confirming there is no mortgage (Section 10.4). Washington real estate attorney's review.
 - Tom's acceptance of the 10% / $1,650 Tier Two terms.
