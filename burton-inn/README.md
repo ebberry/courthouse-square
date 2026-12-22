@@ -40,7 +40,7 @@ sheet, so change both together.
 ## Prospectus
 
 `prospectus.md` → `prospectus.pdf` (`python3 tools/build_burton_prospectus.py`): "A Five-Year Lease
-and a Path to Purchase", v4.6 (December 22, 2026), five pages for the owner. It covers the five-year
+and a Path to Purchase", v4.7 (December 22, 2026), five pages for the owner. It covers the five-year
 path, what changed since July, the rent, who does what, what the owner receives, the capped-share
 price method, the two purchase scenarios, the extension, zoning, and the revenue assumptions. It is
 written as information, not a pitch.
@@ -52,7 +52,7 @@ To change a number, change the model inputs and rebuild both.
 ## Structure (one standalone lease)
 
 `lease.md` is the whole lease: a single-tenant, whole-building lease directly between the owner and
-the tenant. Draft v1.1, December 22, 2026. It keeps the Two-Tier rent structure and the owner's
+the tenant. Draft v1.2, December 22, 2026. It keeps the Two-Tier rent structure and the owner's
 standard protections from the Two-Tier form (late charges, insurance limits, liens, casualty,
 default, holdover, lender and estoppel terms), and leaves out the multi-tenant parts that do not
 apply (CAM charges, proportionate share, escrow and reconciliation, relocation, recapture, security
@@ -87,7 +87,7 @@ for Courthouse Square leases.
 ## Build
 
 - `python3 tools/build_burton_lease.py` → `lease.pdf`. The footer version comes from the
-  `**Draft v1.1 — …**` line.
+  `**Draft v1.2 — …**` line.
 - `python3 tools/build_burton_docx.py` → `lease.docx` for redlining.
 - Both highlight numbers to review (yellow) and blanks to fill in (blue). The rules are in
   `tools/lease_marks.py`; `lease.md` itself has no highlight markup.

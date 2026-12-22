@@ -118,7 +118,7 @@ def figures():
         rents = [r * b.TIER_TWO if i == 0 else max(b.TIER_TWO_MIN, r * b.TIER_TWO) for i, r in enumerate(revs)]
         for i in range(5):
             v[f'y{k}{i + 1}'], v[f't{k}{i + 1}'] = d(revs[i]), d(rents[i])
-        v['sum' + k] = d(sum(round(r) for r in rents))
+        v['sum' + k] = d(sum(rents))
     return v
 
 

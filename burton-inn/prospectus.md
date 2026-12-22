@@ -1,7 +1,7 @@
 # The Burton Inn
 
 **A Five-Year Lease and a Path to Purchase — prepared for the building owner**
-**Draft v4.6 — December 22, 2026 — replaces the July 2026 version**
+**Draft v4.7 — December 22, 2026 — replaces the July 2026 version**
 
 > *A summary of the proposed lease: how the rent works, what the owner receives, and how the purchase price would be set. The projected cost of running the inn is itemized in the attached Exhibit D. Figures are projections from the stated assumptions, not guarantees.*
 
@@ -57,14 +57,14 @@ Rent and property costs of {share_lo}–{share_hi}% of revenue are above the 6�
 | Interior fit-out (about $98,000) | Tenant; stays with the building |
 | Fire suppression and HVAC (about $50,000) | Owner; under way now |
 | Roof, foundation, and structure | Owner |
-| Replacing other building components over $5,000 | Owner; smaller items are the tenant's |
+| Other building repairs or replacements over $5,000 each | Owner; smaller items are the tenant's |
 | Existing code violations, including the sunroom | Owner |
 
 [[pagebreak]]
 
 ## 3 · What the Owner Receives
 
-Lease Year 1 runs from signing through December 31, 2027. Revenue is assumed to build over three years: rooms at 75% of a stabilized year in Lease Year 1 with the kitchen and bar open for half of it, everything at 90% in Lease Year 2 and 100% in Lease Year 3, then 3% growth a year. The figures are Tier Two only.
+Lease Year 1 runs from signing through December 31, 2027. Revenue is assumed to build over three years: rooms at 75% of a stabilized year in Lease Year 1 with the kitchen and bar open for half of it, everything at 90% in Lease Year 2 and 100% in Lease Year 3, then 3% growth a year. The figures are Tier Two only. Totals may differ by $1 because of rounding.
 
 | Lease Year | Conservative revenue | Tier Two to owner | Target revenue | Tier Two to owner |
 |---|--:|--:|--:|--:|
@@ -75,7 +75,6 @@ Lease Year 1 runs from signing through December 31, 2027. Revenue is assumed to 
 | 5 (2031) | {yF5} | {tF5} | {yT5} | {tT5} |
 | **Five-year total** | | **{sumF}** | | **{sumT}** |
 
-- **Property costs the owner no longer pays:** about $19,500 a year for the empty building today, or $97,500 over five years.
 - **Year 1:** with the kitchen open for half the year, the tenant about breaks even. Rent that year is 10% of revenue with no minimum.
 - **If the kitchen is delayed further:** Exhibit D shows a rooms-only year. The rooms alone carry the property costs and the rent.
 - **The $70,000 advance:** the tenant advanced the owner $70,000 under the Side Agreement to pay for the building systems work. The owner plans to repay it by March 31, 2027, on the Side Agreement's terms; any part not repaid by then is credited against rent.
@@ -92,7 +91,7 @@ Lease Year 1 runs from signing through December 31, 2027. Revenue is assumed to 
 
 The price comes from a method agreed now and applied at the value review in spring 2030.
 
-- **Step 1 — Today's value.** Within 30 days after signing, the parties choose one independent appraiser and split the fee. The appraiser values the building as it stands, before the tenant's fit-out, and states the market rate for converting rent to value.
+- **Step 1 — Today's value.** Within 30 days after signing, the parties choose one independent appraiser and split the fee. The appraiser values the building as it stands, before the tenant's fit-out and with the owner's fire suppression and HVAC work counted as complete, and states the market rate for converting rent to value.
 - **Step 2 — Inflation.** At the value review, that value is adjusted for inflation, using the Seattle-area Consumer Price Index, never less than 0% or more than 5% in a year.
 - **Step 3 — Share of proven rent.** The rent earned in Lease Years 2 and 3 is converted to a value at the appraiser's rate. If that value is higher than the adjusted appraisal, half of the difference is added to the price, up to a cap of 10% of the adjusted appraisal.
 - **Step 4 — Until closing.** The price keeps rising with the same inflation index until the sale closes. Nothing else changes it, and the tenant's fit-out is not added.
@@ -126,7 +125,7 @@ A Cornell study of 3,699 hotels found that occupancy takes about 3.1 years on av
 - **Sunroom violation:** the likely gate on new permits. The owner is asked to resolve it and to sign owner consents on permit applications.
 - **Proposed:** if the guest rooms cannot legally reopen by June 30, 2027, the tenant may end the lease.
 
-**King County zoning (Mark Rowe, November 10):** ______________________________________________
+**King County zoning feedback (Mark Rowe):** ______________________________________________
 
 ## 8 · Revenue Assumptions
 
