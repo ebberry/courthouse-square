@@ -40,7 +40,7 @@ sheet, so change both together.
 ## Prospectus
 
 `prospectus.md` → `prospectus.pdf` (`python3 tools/build_burton_prospectus.py`): "A Five-Year Lease
-and a Path to Purchase", v4.5 (December 21, 2026), five pages for the owner. It covers the five-year
+and a Path to Purchase", v4.6 (December 22, 2026), five pages for the owner. It covers the five-year
 path, what changed since July, the rent, who does what, what the owner receives, the capped-share
 price method, the two purchase scenarios, the extension, zoning, and the revenue assumptions. It is
 written as information, not a pitch.
@@ -57,10 +57,10 @@ standard protections from the Two-Tier form (late charges, insurance limits, lie
 default, holdover, lender and estoppel terms), and leaves out the multi-tenant parts that do not
 apply (CAM charges, proportionate share, escrow and reconciliation, relocation, recapture, security
 deposit, guaranty, site rules). Sections: 1 Parties and Property · 2 Term and Renewal · 3 Rent ·
-4 Books, Reports, and Landlord's Inspection · 5 Use and Operating Standards · 6 Condition, Repairs,
-and Improvements · 7 Utilities, Insurance, and Indemnity · 8 Zoning, Permits, and Opening ·
+4 Books and Inspection · 5 Use and Operating Standards · 6 Condition and
+Repairs · 7 Insurance and Utilities · 8 Zoning, Permits, and Opening ·
 9 Casualty and Condemnation · 10 Transfers, Entry, and Lenders · 11 Default and Remedies ·
-12 Resolving Disputes · 13 Path to Purchase · 14 Shared Septic, Alley, and Yellow House ·
+12 Resolving Disputes · 13 Path to Purchase · 14 Septic, Alley, Yellow House ·
 15 General; Exhibits A Legal Description · B Landlord's Work · C Tier One Budget.
 
 The earlier three-section draft (Section 1/3 `terms-sheet.md` v0.16 on top of the shared form

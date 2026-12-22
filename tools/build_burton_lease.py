@@ -13,7 +13,7 @@
 import re
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.units import inch
-from reportlab.platypus import SimpleDocTemplate, PageBreak
+from reportlab.platypus import SimpleDocTemplate, PageBreak, CondPageBreak
 
 import build_lease_docs as house
 
@@ -47,6 +47,16 @@ def check_glyphs(*mds):
                          "(would render as tofu). Replace them:\n" + "\n".join(lines))
 
 
+def keep_headings(story):
+    """Start a new page when a section heading would be stranded at the bottom."""
+    out = []
+    for f in story:
+        if getattr(getattr(f, 'style', None), 'name', '') == 'h2':
+            out.append(CondPageBreak(1.5 * inch))
+        out.append(f)
+    return out
+
+
 def build(story, out, title, footer):
     doc = SimpleDocTemplate(out, pagesize=letter,
                             leftMargin=0.85 * inch, rightMargin=0.85 * inch,
@@ -61,6 +71,6 @@ if __name__ == '__main__':
         md = f.read()
     ver = version_of(md)
     check_glyphs(md)
-    build(house.md_to_story(md), BDIR + '/lease.pdf',
+    build(keep_headings(house.md_to_story(md)), BDIR + '/lease.pdf',
           'The Burton Inn Lease',
           f'The Burton Inn Lease    {ver}')

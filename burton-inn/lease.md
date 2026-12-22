@@ -66,7 +66,7 @@
 
 **3.8 The $70,000 advance.** Tenant advanced Landlord $70,000 under the Side Agreement to pay for building systems work. Landlord will repay it by March 31, 2027, on the Side Agreement's terms. Any part not repaid by then is credited against Rent as it comes due until it is used up. If Tenant buys the property under Section 13, any part not yet repaid or credited is credited toward the Purchase Price.
 
-## 4 · Books, Reports, and Landlord's Inspection
+## 4 · Books and Inspection
 
 **4.1 Books.** Tenant keeps complete and accurate books for the business at the Premises, on a consistent accounting basis. Every sale is recorded through Tenant's point-of-sale or booking system, or, for a visiting vendor's own sales, in a written report Tenant obtains from the vendor, and the business's receipts are deposited in bank accounts used for the business. Tenant keeps these records for four (4) years.
 
@@ -104,7 +104,7 @@
 
 **5.11 Hazardous materials.** Tenant will keep no hazardous materials on the Premises other than ordinary cleaning, maintenance, kitchen, and bar supplies, kept in reasonable quantities and in compliance with law, including the Washington Model Toxics Control Act. Tenant will indemnify Landlord against claims and cleanup costs arising from Tenant's use, storage, or release of hazardous materials. Tenant is not responsible for hazardous materials present before the Lease Start Date.
 
-## 6 · Condition, Repairs, and Improvements
+## 6 · Condition and Repairs
 
 **6.1 As-is.** Tenant has inspected the Premises and accepts them in their condition on the Lease Start Date, except for Landlord's Work in Exhibit B. Landlord has made no promises about the Premises other than those in this Lease.
 
@@ -122,7 +122,7 @@
 
 **6.8 If Landlord does not make a repair.** If Landlord has not started a repair or replacement it owes within thirty (30) days after Tenant's written notice, or does not then finish it diligently, Tenant may do the work and deduct its reasonable, documented cost from Tier Two as it comes due. In an emergency that threatens people, the building, or Tenant's ability to operate, Tenant may act at once after giving Landlord whatever notice is practical. A good-faith deduction under this Section is not a failure to pay Rent. If Landlord disagrees, the matter goes to Section 12.
 
-## 7 · Utilities, Insurance, and Indemnity
+## 7 · Insurance and Utilities
 
 **7.1 Utilities.** Tenant puts all utilities in its own name and pays them directly, including electricity, natural gas, water, trash and recycling, telephone, and internet. Landlord is not liable for utility interruptions it did not cause through gross negligence or willful misconduct.
 
@@ -239,7 +239,7 @@
 
 **13.9 Right to match.** If the Option ends without a purchase, then for the rest of the Term, including the Renewal Term, Landlord will not sell the property without first giving Tenant written notice of the price and terms of any offer Landlord is prepared to accept. Tenant has thirty (30) days to agree in writing to buy on the same price and terms. If Tenant does not, Landlord may complete that sale within one hundred eighty (180) days, subject to this Lease. This Section does not apply to a transfer to Landlord's family members or to an entity they own, which takes subject to this Lease and this Section.
 
-## 14 · Shared Septic, Alley, and Yellow House
+## 14 · Septic, Alley, Yellow House
 
 **14.1 Shared septic.** The Premises share a septic system with the neighboring Yellow House property [describe location and any recorded easement or septic agreement]. Tenant may use the system as needed for the permitted use, within its permitted capacity. Routine pumping and maintenance costs are shared eighty percent (80%) to the Premises and twenty percent (20%) to the Yellow House. Tenant pays the Premises' share, and pays for its own grease-trap service. Repair and replacement of the system are Landlord's responsibility [, shared with the Yellow House owner as their agreement provides].
 

@@ -49,7 +49,7 @@ def table(rows):
     # Column widths from content length: numbers stay narrow, prose gets room.
     def weight(j):
         longest = max(len(re.sub(r'\*', '', r[j])) for r in [header] + body)
-        return max(longest, 12 if right[j] else 9) ** 0.72
+        return max(longest, 17 if right[j] else 9) ** 0.72
     w = [weight(j) for j in range(ncol)]
     widths = [WIDTH * x / sum(w) for x in w]
     data = [[Paragraph(house.inline(h).upper(), HEAD_R if right[j] else HEAD)
